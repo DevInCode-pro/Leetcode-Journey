@@ -7,9 +7,9 @@ My accepted LeetCode solutions for **THARUN_DEV_666**, classified by difficulty 
 | Difficulty | Solved |
 | --- | ---: |
 | EASY | 79 |
-| MEDIUM | 66 |
+| MEDIUM | 68 |
 | HARD | 17 |
-| **Total** | **162** |
+| **Total** | **164** |
 
 ## EASY (79)
 
@@ -95,7 +95,7 @@ My accepted LeetCode solutions for **THARUN_DEV_666**, classified by difficulty 
 | 4134 | K-Step Array Simulation | [4134-k-step-array-simulation.py](./EASY/4134-k-step-array-simulation.py) | Python3 |
 | 4139 | Longest Subsequence With Prime Differences I | [4139-longest-subsequence-with-prime-differences-i.cpp](./EASY/4139-longest-subsequence-with-prime-differences-i.cpp) | C++ |
 
-## MEDIUM (66)
+## MEDIUM (68)
 
 | # | Problem | Solution | Language |
 | ---: | --- | --- | --- |
@@ -128,6 +128,7 @@ My accepted LeetCode solutions for **THARUN_DEV_666**, classified by difficulty 
 | 1769 | Minimum Number of Operations to Move All Balls to Each Box | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box.py](./MEDIUM/1769-minimum-number-of-operations-to-move-all-balls-to-each-box.py) | Python3 |
 | 1828 | Queries on Number of Points Inside a Circle | [1828-queries-on-number-of-points-inside-a-circle.cpp](./MEDIUM/1828-queries-on-number-of-points-inside-a-circle.cpp) | C++ |
 | 1992 | Find All Groups of Farmland | [1992-find-all-groups-of-farmland.py](./MEDIUM/1992-find-all-groups-of-farmland.py) | Python3 |
+| 2044 | Count Number of Maximum Bitwise-OR Subsets | [2044-count-number-of-maximum-bitwise-or-subsets.py](./MEDIUM/2044-count-number-of-maximum-bitwise-or-subsets.py) | Python3 |
 | 2161 | Partition Array According to Given Pivot | [2161-partition-array-according-to-given-pivot.cpp](./MEDIUM/2161-partition-array-according-to-given-pivot.cpp) | C++ |
 | 2221 | Find Triangular Sum of an Array | [2221-find-triangular-sum-of-an-array.py](./MEDIUM/2221-find-triangular-sum-of-an-array.py) | Python3 |
 | 2256 | Minimum Average Difference | [2256-minimum-average-difference.py](./MEDIUM/2256-minimum-average-difference.py) | Python3 |
@@ -141,6 +142,7 @@ My accepted LeetCode solutions for **THARUN_DEV_666**, classified by difficulty 
 | 3561 | Resulting String After Adjacent Removals | [3561-resulting-string-after-adjacent-removals.py](./MEDIUM/3561-resulting-string-after-adjacent-removals.py) | Python3 |
 | 3693 | Climbing Stairs II | [3693-climbing-stairs-ii.py](./MEDIUM/3693-climbing-stairs-ii.py) | Python3 |
 | 3732 | Maximum Product of Three Elements After One Replacement | [3732-maximum-product-of-three-elements-after-one-replacement.py](./MEDIUM/3732-maximum-product-of-three-elements-after-one-replacement.py) | Python3 |
+| 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py](./MEDIUM/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) | Python3 |
 | 3760 | Maximum Substrings With Distinct Start | [3760-maximum-substrings-with-distinct-start.py](./MEDIUM/3760-maximum-substrings-with-distinct-start.py) | Python3 |
 | 3946 | Maximum Number of Items From Sale I | [3946-maximum-number-of-items-from-sale-i.py](./MEDIUM/3946-maximum-number-of-items-from-sale-i.py) | Python3 |
 | 3947 | Maximum Number of Items From Sale II | [3947-maximum-number-of-items-from-sale-ii.py](./MEDIUM/3947-maximum-number-of-items-from-sale-ii.py) | Python3 |
