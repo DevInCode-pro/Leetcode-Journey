@@ -1,0 +1,2800 @@
+{
+  "schema_version": 1,
+  "solutions": [
+    {
+      "id": 1,
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/0001-two-sum.cpp",
+      "algorithm": "Brute Force Pairwise Search",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "approach": "Checks all index pairs (i, j) to find two elements summing to target.",
+      "optimized_path": "optimized-solutions/EASY/0001-two-sum.cpp"
+    },
+    {
+      "id": 9,
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/0009-palindrome-number.py",
+      "algorithm": "Digit Reversal",
+      "topics": [
+        "Math"
+      ],
+      "time_complexity": "O(log10(x))",
+      "space_complexity": "O(1)",
+      "approach": "Reverses decimal digits numerically and compares with the original integer."
+    },
+    {
+      "id": 13,
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/0013-roman-to-integer.py",
+      "algorithm": "Adjacent Pair Scan",
+      "topics": [
+        "Hash Table",
+        "Math",
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Adds or subtracts each Roman numeral based on whether the next numeral is larger."
+    },
+    {
+      "id": 14,
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/0014-longest-common-prefix.py",
+      "algorithm": "Horizontal Scanning",
+      "topics": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "time_complexity": "O(S)",
+      "space_complexity": "O(1)",
+      "approach": "Iteratively shrinks the prefix until every string starts with it."
+    },
+    {
+      "id": 27,
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/0027-remove-element.cpp",
+      "algorithm": "Two Pointers",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Partitions non-target elements to the front via in-place swaps."
+    },
+    {
+      "id": 35,
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/0035-search-insert-position.cpp",
+      "algorithm": "Linear Scan",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Scans sequentially for the first element greater than or equal to target.",
+      "optimized_path": "optimized-solutions/EASY/0035-search-insert-position.cpp"
+    },
+    {
+      "id": 83,
+      "title": "Remove Duplicates from Sorted List",
+      "slug": "remove-duplicates-from-sorted-list",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/0083-remove-duplicates-from-sorted-list.cpp",
+      "algorithm": "Linked List Traversal",
+      "topics": [
+        "Linked List"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Bypasses consecutive duplicate nodes in a sorted singly linked list."
+    },
+    {
+      "id": 118,
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/0118-pascals-triangle.py",
+      "algorithm": "Recursive Row Construction",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "time_complexity": "O(numRows^2)",
+      "space_complexity": "O(numRows^2)",
+      "approach": "Recursively builds prior rows and sums adjacent entries for the current row."
+    },
+    {
+      "id": 283,
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/0283-move-zeroes.cpp",
+      "algorithm": "Two Pointers",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Swaps non-zero values forward while preserving relative order."
+    },
+    {
+      "id": 292,
+      "title": "Nim Game",
+      "slug": "nim-game",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/0292-nim-game.py",
+      "algorithm": "Game Theory / Modulo Bitmask",
+      "topics": [
+        "Math",
+        "Brainteaser",
+        "Minimax",
+        "Game Theory",
+        "Nim Game",
+        "Impartial Game"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Returns whether n is not divisible by 4 using bitwise n & 3."
+    },
+    {
+      "id": 344,
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/0344-reverse-string.cpp",
+      "algorithm": "In-Place Reverse",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Reverses the character vector using reverse iterators."
+    },
+    {
+      "id": 349,
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/0349-intersection-of-two-arrays.py",
+      "algorithm": "Hash Set Intersection",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "time_complexity": "O(n + m)",
+      "space_complexity": "O(n + m)",
+      "approach": "Converts both arrays to sets and computes their intersection."
+    },
+    {
+      "id": 412,
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/0412-fizz-buzz.py",
+      "algorithm": "Simulation / Modulo Rules",
+      "topics": [
+        "Math",
+        "String",
+        "Simulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Builds the output list by checking divisibility by 3 and 5 for 1..n."
+    },
+    {
+      "id": 414,
+      "title": "Third Maximum Number",
+      "slug": "third-maximum-number",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/0414-third-maximum-number.cpp",
+      "algorithm": "Three-Pass Maximum Scan",
+      "topics": [
+        "Array",
+        "Sorting"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Finds the first, second, and third distinct maxima across three linear passes."
+    },
+    {
+      "id": 709,
+      "title": "To Lower Case",
+      "slug": "to-lower-case",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/0709-to-lower-case.cpp",
+      "algorithm": "ASCII Character Mapping",
+      "topics": [
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Shifts uppercase ASCII characters by +32 in place."
+    },
+    {
+      "id": 771,
+      "title": "Jewels and Stones",
+      "slug": "jewels-and-stones",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/0771-jewels-and-stones.cpp",
+      "algorithm": "Linear Character Counting",
+      "topics": [
+        "Hash Table",
+        "String"
+      ],
+      "time_complexity": "O(|J| * |S|)",
+      "space_complexity": "O(1)",
+      "approach": "Counts occurrences of each jewel character in stones using std::count.",
+      "optimized_path": "optimized-solutions/EASY/0771-jewels-and-stones.cpp"
+    },
+    {
+      "id": 888,
+      "title": "Fair Candy Swap",
+      "slug": "fair-candy-swap",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/0888-fair-candy-swap.py",
+      "algorithm": "Hash Set Lookup",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Binary Search",
+        "Sorting"
+      ],
+      "time_complexity": "O(n + m)",
+      "space_complexity": "O(n + m)",
+      "approach": "Computes half the sum difference and checks complements in a set."
+    },
+    {
+      "id": 977,
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/0977-squares-of-a-sorted-array.cpp",
+      "algorithm": "Transform and Sort",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(log n)",
+      "approach": "Squares each element in place and sorts the resulting vector.",
+      "optimized_path": "optimized-solutions/EASY/0977-squares-of-a-sorted-array.cpp"
+    },
+    {
+      "id": 1021,
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/1021-remove-outermost-parentheses.cpp",
+      "algorithm": "Parenthesis Depth Counter",
+      "topics": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Tracks nesting depth and omits characters at depth 0 boundaries."
+    },
+    {
+      "id": 1051,
+      "title": "Height Checker",
+      "slug": "height-checker",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/1051-height-checker.cpp",
+      "algorithm": "Sorting Comparison",
+      "topics": [
+        "Array",
+        "Sorting",
+        "Counting Sort",
+        "Bubble Sort"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(n)",
+      "approach": "Sorts a copy of heights and counts mismatched indices."
+    },
+    {
+      "id": 1207,
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/1207-unique-number-of-occurrences.cpp",
+      "algorithm": "Sorting and Run Counting",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(n)",
+      "approach": "Sorts the array to collect run frequencies, then sorts frequencies for duplicates.",
+      "optimized_path": "optimized-solutions/EASY/1207-unique-number-of-occurrences.cpp"
+    },
+    {
+      "id": 1295,
+      "title": "Find Numbers with Even Number of Digits",
+      "slug": "find-numbers-with-even-number-of-digits",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/1295-find-numbers-with-even-number-of-digits.cpp",
+      "algorithm": "String Digit Counting",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "time_complexity": "O(n log10(M))",
+      "space_complexity": "O(log10(M))",
+      "approach": "Converts each number to a string and checks even length."
+    },
+    {
+      "id": 1351,
+      "title": "Count Negative Numbers in a Sorted Matrix",
+      "slug": "count-negative-numbers-in-a-sorted-matrix",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/1351-count-negative-numbers-in-a-sorted-matrix.py",
+      "algorithm": "String Serialization Sign Count",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Matrix"
+      ],
+      "time_complexity": "O(m * n * D)",
+      "space_complexity": "O(m * n * D)",
+      "approach": "Counts minus signs in the string representation of the grid."
+    },
+    {
+      "id": 1385,
+      "title": "Find the Distance Value Between Two Arrays",
+      "slug": "find-the-distance-value-between-two-arrays",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/1385-find-the-distance-value-between-two-arrays.py",
+      "algorithm": "Brute Force Nested Check",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "time_complexity": "O(n * m)",
+      "space_complexity": "O(1)",
+      "approach": "Checks every arr1 element against all arr2 elements for distance > d.",
+      "optimized_path": "optimized-solutions/EASY/1385-find-the-distance-value-between-two-arrays.py"
+    },
+    {
+      "id": 1431,
+      "title": "Kids With the Greatest Number of Candies",
+      "slug": "kids-with-the-greatest-number-of-candies",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/1431-kids-with-the-greatest-number-of-candies.cpp",
+      "algorithm": "Maximum Scan",
+      "topics": [
+        "Array"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Finds the maximum candies and checks each kid after adding extraCandies."
+    },
+    {
+      "id": 1480,
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/1480-running-sum-of-1d-array.cpp",
+      "algorithm": "In-Place Prefix Sum",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Accumulates prefix sums directly into the input vector."
+    },
+    {
+      "id": 1486,
+      "title": "XOR Operation in an Array",
+      "slug": "xor-operation-in-an-array",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/1486-xor-operation-in-an-array.py",
+      "algorithm": "Array Construction + XOR Fold",
+      "topics": [
+        "Math",
+        "Bit Manipulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Constructs the arithmetic sequence and XORs all terms."
+    },
+    {
+      "id": 1512,
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/1512-number-of-good-pairs.cpp",
+      "algorithm": "Brute Force Pair Enumeration",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Counting"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "approach": "Counts equal pairs (i, j) with i < j via nested loops.",
+      "optimized_path": "optimized-solutions/EASY/1512-number-of-good-pairs.cpp"
+    },
+    {
+      "id": 1672,
+      "title": "Richest Customer Wealth",
+      "slug": "richest-customer-wealth",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/1672-richest-customer-wealth.py",
+      "algorithm": "Row Sum Maximum",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "time_complexity": "O(m * n)",
+      "space_complexity": "O(1)",
+      "approach": "Finds the maximum row sum across all customer accounts."
+    },
+    {
+      "id": 1816,
+      "title": "Truncate Sentence",
+      "slug": "truncate-sentence",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/1816-truncate-sentence.py",
+      "algorithm": "String Split and Join",
+      "topics": [
+        "Array",
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Splits on spaces, slices the first k words, and rejoins them."
+    },
+    {
+      "id": 1844,
+      "title": "Replace All Digits with Characters",
+      "slug": "replace-all-digits-with-characters",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/1844-replace-all-digits-with-characters.py",
+      "algorithm": "In-Place Bytearray Mutation",
+      "topics": [
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Modifies odd indices in a mutable ASCII bytearray using preceding characters."
+    },
+    {
+      "id": 1920,
+      "title": "Build Array from Permutation",
+      "slug": "build-array-from-permutation",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/1920-build-array-from-permutation.cpp",
+      "algorithm": "Direct Index Mapping",
+      "topics": [
+        "Array",
+        "Simulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Builds ans[i] = nums[nums[i]] in a single pass."
+    },
+    {
+      "id": 1929,
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/1929-concatenation-of-array.cpp",
+      "algorithm": "Vector Resize and Copy",
+      "topics": [
+        "Array",
+        "Simulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Resizes nums to 2n and copies the first half into the second."
+    },
+    {
+      "id": 2000,
+      "title": "Reverse Prefix of Word",
+      "slug": "reverse-prefix-of-word",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2000-reverse-prefix-of-word.py",
+      "algorithm": "Find and Slice Reversal",
+      "topics": [
+        "Two Pointers",
+        "String",
+        "Stack"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Locates the first occurrence of ch and reverses the prefix up to it."
+    },
+    {
+      "id": 2011,
+      "title": "Final Value of Variable After Performing Operations",
+      "slug": "final-value-of-variable-after-performing-operations",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2011-final-value-of-variable-after-performing-operations.py",
+      "algorithm": "Single-Pass Summation",
+      "topics": [
+        "Array",
+        "String",
+        "Simulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Checks each operation's middle character to add +1 or -1."
+    },
+    {
+      "id": 2089,
+      "title": "Find Target Indices After Sorting Array",
+      "slug": "find-target-indices-after-sorting-array",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2089-find-target-indices-after-sorting-array.py",
+      "algorithm": "Counting Without Sorting",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Sorting"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(k)",
+      "approach": "Counts elements strictly less than and <= target to compute the index range."
+    },
+    {
+      "id": 2124,
+      "title": "Check if All A's Appears Before All B's",
+      "slug": "check-if-all-as-appears-before-all-bs",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2124-check-if-all-as-appears-before-all-bs.py",
+      "algorithm": "Substring Check",
+      "topics": [
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Verifies that the forbidden substring 'ba' does not appear."
+    },
+    {
+      "id": 2220,
+      "title": "Minimum Bit Flips to Convert Number",
+      "slug": "minimum-bit-flips-to-convert-number",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/2220-minimum-bit-flips-to-convert-number.cpp",
+      "algorithm": "XOR Popcount",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "time_complexity": "O(log(max(start, goal)))",
+      "space_complexity": "O(1)",
+      "approach": "Counts set bits in start ^ goal by shifting right."
+    },
+    {
+      "id": 2235,
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/2235-add-two-integers.cpp",
+      "algorithm": "Direct Arithmetic",
+      "topics": [
+        "Math"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Returns num1 + num2 directly."
+    },
+    {
+      "id": 2243,
+      "title": "Calculate Digit Sum of a String",
+      "slug": "calculate-digit-sum-of-a-string",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2243-calculate-digit-sum-of-a-string.py",
+      "algorithm": "Batched String Simulation",
+      "topics": [
+        "String",
+        "Simulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Repeatedly partitions the string into k-sized chunks and sums their digits."
+    },
+    {
+      "id": 2325,
+      "title": "Decode the Message",
+      "slug": "decode-the-message",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2325-decode-the-message.py",
+      "algorithm": "Hash Map Substitution Cipher",
+      "topics": [
+        "Hash Table",
+        "String"
+      ],
+      "time_complexity": "O(K + M)",
+      "space_complexity": "O(M)",
+      "approach": "Builds a 26-letter substitution map from key and decodes message."
+    },
+    {
+      "id": 2418,
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/2418-sort-the-people.cpp",
+      "algorithm": "Hash Map + Descending Sort",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(n)",
+      "approach": "Maps heights to names, sorts heights descending, and reconstructs names.",
+      "optimized_path": "optimized-solutions/EASY/2418-sort-the-people.cpp"
+    },
+    {
+      "id": 2553,
+      "title": "Separate the Digits in an Array",
+      "slug": "separate-the-digits-in-an-array",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2553-separate-the-digits-in-an-array.py",
+      "algorithm": "String Digit Extraction",
+      "topics": [
+        "Array",
+        "Simulation"
+      ],
+      "time_complexity": "O(n * D)",
+      "space_complexity": "O(n * D)",
+      "approach": "Converts each integer to characters and appends each parsed digit."
+    },
+    {
+      "id": 2652,
+      "title": "Sum Multiples",
+      "slug": "sum-multiples",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2652-sum-multiples.py",
+      "algorithm": "Linear Divisibility Scan",
+      "topics": [
+        "Math"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Sums integers in [1, n] divisible by 3, 5, or 7."
+    },
+    {
+      "id": 2769,
+      "title": "Find the Maximum Achievable Number",
+      "slug": "find-the-maximum-achievable-number",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/2769-find-the-maximum-achievable-number.cpp",
+      "algorithm": "Closed-Form Math",
+      "topics": [
+        "Math"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Returns num + 2 * t directly."
+    },
+    {
+      "id": 2778,
+      "title": "Sum of Squares of Special Elements ",
+      "slug": "sum-of-squares-of-special-elements",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2778-sum-of-squares-of-special-elements.py",
+      "algorithm": "Divisor Index Check",
+      "topics": [
+        "Array",
+        "Enumeration"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Adds squares of elements whose 1-based index divides n."
+    },
+    {
+      "id": 2824,
+      "title": "Count Pairs Whose Sum is Less than Target",
+      "slug": "count-pairs-whose-sum-is-less-than-target",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2824-count-pairs-whose-sum-is-less-than-target.py",
+      "algorithm": "Sorting + Two Pointers",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(1)",
+      "approach": "Sorts nums and counts valid pairs per left pointer in O(n) after sorting."
+    },
+    {
+      "id": 2894,
+      "title": "Divisible and Non-divisible Sums Difference",
+      "slug": "divisible-and-non-divisible-sums-difference",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2894-divisible-and-non-divisible-sums-difference.py",
+      "algorithm": "Linear Partition Sum",
+      "topics": [
+        "Math"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Accumulates sums of integers divisible and not divisible by m."
+    },
+    {
+      "id": 2974,
+      "title": "Minimum Number Game",
+      "slug": "minimum-number-game",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2974-minimum-number-game.py",
+      "algorithm": "Sorting + Pairwise Swap",
+      "topics": [
+        "Array",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Simulation"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(n)",
+      "approach": "Sorts nums and swaps consecutive pairs using reduce/concat."
+    },
+    {
+      "id": 3105,
+      "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
+      "slug": "longest-strictly-increasing-or-strictly-decreasing-subarray",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.cpp",
+      "algorithm": "Single-Pass Run Tracking",
+      "topics": [
+        "Array"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Tracks consecutive strictly increasing and decreasing lengths simultaneously."
+    },
+    {
+      "id": 3110,
+      "title": "Score of a String",
+      "slug": "score-of-a-string",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3110-score-of-a-string.py",
+      "algorithm": "Adjacent ASCII Difference Sum",
+      "topics": [
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Sums absolute ASCII differences between consecutive characters."
+    },
+    {
+      "id": 3190,
+      "title": "Find Minimum Operations to Make All Elements Divisible by Three",
+      "slug": "find-minimum-operations-to-make-all-elements-divisible-by-three",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3190-find-minimum-operations-to-make-all-elements-divisible-by-three.py",
+      "algorithm": "Modulo Counting",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Counts elements not divisible by 3."
+    },
+    {
+      "id": 3360,
+      "title": "Stone Removal Game",
+      "slug": "stone-removal-game",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/3360-stone-removal-game.cpp",
+      "algorithm": "Precomputed Bitmask Lookup",
+      "topics": [
+        "Math",
+        "Simulation"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Queries a 64-bit precomputed winning-state mask shifted by n."
+    },
+    {
+      "id": 3364,
+      "title": "Minimum Positive Sum Subarray ",
+      "slug": "minimum-positive-sum-subarray",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3364-minimum-positive-sum-subarray.py",
+      "algorithm": "Nested Subarray Enumeration",
+      "topics": [
+        "Array",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "approach": "Evaluates all subarrays of length in [l, r] and tracks the minimum positive sum."
+    },
+    {
+      "id": 3411,
+      "title": "Maximum Subarray With Equal Products",
+      "slug": "maximum-subarray-with-equal-products",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3411-maximum-subarray-with-equal-products.py",
+      "algorithm": "Sliding Window + GCD",
+      "topics": [
+        "Array",
+        "Math",
+        "Sliding Window",
+        "Enumeration",
+        "Number Theory"
+      ],
+      "time_complexity": "O(n * log(V))",
+      "space_complexity": "O(1)",
+      "approach": "Maintains a pairwise-coprime window via gcd checks and product division."
+    },
+    {
+      "id": 3498,
+      "title": "Reverse Degree of a String",
+      "slug": "reverse-degree-of-a-string",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/3498-reverse-degree-of-a-string.cpp",
+      "algorithm": "Weighted Character Sum",
+      "topics": [
+        "String",
+        "Simulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Sums (i + 1) * ('z' - s[i] + 1) across the string."
+    },
+    {
+      "id": 3512,
+      "title": "Minimum Operations to Make Array Sum Divisible by K",
+      "slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3512-minimum-operations-to-make-array-sum-divisible-by-k.py",
+      "algorithm": "Modular Sum",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Returns sum(nums) % k directly."
+    },
+    {
+      "id": 3668,
+      "title": "Restore Finishing Order",
+      "slug": "restore-finishing-order",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3668-restore-finishing-order.py",
+      "algorithm": "Hash Set Filtering",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "time_complexity": "O(n + m)",
+      "space_complexity": "O(m)",
+      "approach": "Preserves order of elements in order that appear in set(friends)."
+    },
+    {
+      "id": 3731,
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3731-find-missing-elements.py",
+      "algorithm": "Hash Set Range Scan",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "time_complexity": "O(R + n)",
+      "space_complexity": "O(n)",
+      "approach": "Finds integers between min(nums) and max(nums) absent from set(nums)."
+    },
+    {
+      "id": 3736,
+      "title": "Minimum Moves to Equal Array Elements III",
+      "slug": "minimum-moves-to-equal-array-elements-iii",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3736-minimum-moves-to-equal-array-elements-iii.py",
+      "algorithm": "Math Reduction",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Computes len(nums) * max(nums) - sum(nums)."
+    },
+    {
+      "id": 3783,
+      "title": "Mirror Distance of an Integer",
+      "slug": "mirror-distance-of-an-integer",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3783-mirror-distance-of-an-integer.py",
+      "algorithm": "String Reversal Math",
+      "topics": [
+        "Math"
+      ],
+      "time_complexity": "O(log10(n))",
+      "space_complexity": "O(log10(n))",
+      "approach": "Computes |n - int(str(n)[::-1])|."
+    },
+    {
+      "id": 3794,
+      "title": "Reverse String Prefix",
+      "slug": "reverse-string-prefix",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/3794-reverse-string-prefix.cpp",
+      "algorithm": "In-Place Prefix Swap",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "time_complexity": "O(k)",
+      "space_complexity": "O(1)",
+      "approach": "Swaps symmetric characters in s[0..k-1]."
+    },
+    {
+      "id": 3884,
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3884-first-matching-character-from-both-ends.py",
+      "algorithm": "Two-End Scan",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Finds the smallest i <= n // 2 where s[i] == s[n - i - 1]."
+    },
+    {
+      "id": 3898,
+      "title": "Find the Degree of Each Vertex",
+      "slug": "find-the-degree-of-each-vertex",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3898-find-the-degree-of-each-vertex.py",
+      "algorithm": "Adjacency Matrix Row Sum",
+      "topics": [
+        "Array",
+        "Graph Theory",
+        "Matrix"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(n)",
+      "approach": "Sums each row of the adjacency matrix to get vertex degrees."
+    },
+    {
+      "id": 3925,
+      "title": "Concatenate Array With Reverse",
+      "slug": "concatenate-array-with-reverse",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3925-concatenate-array-with-reverse.py",
+      "algorithm": "Slice Reversal Concatenation",
+      "topics": [
+        "Array",
+        "Simulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Concatenates nums with its reversed copy."
+    },
+    {
+      "id": 3945,
+      "title": "Digit Frequency Score",
+      "slug": "digit-frequency-score",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3945-digit-frequency-score.py",
+      "algorithm": "Digit Extraction",
+      "topics": [
+        "Hash Table",
+        "Math"
+      ],
+      "time_complexity": "O(log10(n))",
+      "space_complexity": "O(1)",
+      "approach": "Extracts and sums the decimal digits of n."
+    },
+    {
+      "id": 4061,
+      "title": "Minimum Queen Moves to Reach Target",
+      "slug": "minimum-queen-moves-to-reach-target",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4061-minimum-queen-moves-to-reach-target.cpp",
+      "algorithm": "Chessboard Geometry",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Returns 0 if same square, 1 if aligned horizontally/vertically/diagonally, else 2."
+    },
+    {
+      "id": 4070,
+      "title": "Minimum Rotations to Dial a Number I",
+      "slug": "minimum-rotations-to-dial-a-number-i",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4070-minimum-rotations-to-dial-a-number-i.cpp",
+      "algorithm": "Circular Distance Greedy",
+      "topics": [
+        "String",
+        "Greedy",
+        "Simulation"
+      ],
+      "time_complexity": "O(|s|)",
+      "space_complexity": "O(1)",
+      "approach": "Sums min clockwise and counterclockwise steps on a 10-digit dial."
+    },
+    {
+      "id": 4074,
+      "title": "Maximum Product Pair With Target Sum",
+      "slug": "maximum-product-pair-with-target-sum",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4074-maximum-product-pair-with-target-sum.cpp",
+      "algorithm": "Brute Force Pair Search",
+      "topics": [
+        "Array",
+        "Enumeration"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "approach": "Checks all ordered pairs summing to target with nums[i] > nums[j] for max product."
+    },
+    {
+      "id": 4078,
+      "title": "Three Fibonacci Sum",
+      "slug": "three-fibonacci-sum",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4078-three-fibonacci-sum.cpp",
+      "algorithm": "Precomputed Fibonacci Sliding Window",
+      "topics": [
+        "Math",
+        "Simulation"
+      ],
+      "time_complexity": "O(log(n))",
+      "space_complexity": "O(log(n))",
+      "approach": "Generates Fibonacci numbers up to 1e9 and checks consecutive triples summing to n."
+    },
+    {
+      "id": 4083,
+      "title": "Minimum Deletions to Make Array Sharp",
+      "slug": "minimum-deletions-to-make-array-sharp",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4083-minimum-deletions-to-make-array-sharp.cpp",
+      "algorithm": "In-Place Vector Erase",
+      "topics": [
+        "Array",
+        "Greedy"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "approach": "Erases adjacent duplicate elements in place while counting deletions.",
+      "optimized_path": "optimized-solutions/EASY/4083-minimum-deletions-to-make-array-sharp.cpp"
+    },
+    {
+      "id": 4092,
+      "title": "Binary Digit Score",
+      "slug": "binary-digit-score",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/4092-binary-digit-score.py",
+      "algorithm": "Binary Popcount Comparison",
+      "topics": [
+        "Bit Manipulation",
+        "Math"
+      ],
+      "time_complexity": "O(log(max(a, b)))",
+      "space_complexity": "O(log(max(a, b)))",
+      "approach": "Counts set bits in a and b and computes product or integer quotient."
+    },
+    {
+      "id": 4097,
+      "title": "Minimum Value of Merged Integers",
+      "slug": "minimum-value-of-merged-integers",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4097-minimum-value-of-merged-integers.cpp",
+      "algorithm": "Pairwise Decimal Concatenation",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "time_complexity": "O(n * log10(M))",
+      "space_complexity": "O(1)",
+      "approach": "Concatenates consecutive pairs mathematically and tracks the minimum."
+    },
+    {
+      "id": 4111,
+      "title": "Count Consistent Subarrays I",
+      "slug": "count-consistent-subarrays-i",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/4111-count-consistent-subarrays-i.py",
+      "algorithm": "Nested Subarray AND/Min Scan",
+      "topics": [
+        "Array",
+        "Bit Manipulation",
+        "Enumeration"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "approach": "Tracks running bitwise AND and minimum across all subarrays."
+    },
+    {
+      "id": 4116,
+      "title": "Assign Umbrella on Rainy Days",
+      "slug": "assign-umbrella-on-rainy-days",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4116-assign-umbrella-on-rainy-days.cpp",
+      "algorithm": "Greedy Load Balancing",
+      "topics": [
+        "Array",
+        "Greedy",
+        "Simulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Assigns Alice on consecutive rainy days and balances counts with Bob."
+    },
+    {
+      "id": 4120,
+      "title": "Count Dominant Elements",
+      "slug": "count-dominant-elements",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4120-count-dominant-elements.cpp",
+      "algorithm": "Local Neighbor Comparison",
+      "topics": [
+        "Array",
+        "Enumeration"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Compares each element with the average of its immediate neighbors."
+    },
+    {
+      "id": 4125,
+      "title": "Find the Mirror Exception",
+      "slug": "find-the-mirror-exception",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/4125-find-the-mirror-exception.py",
+      "algorithm": "Linear Reverse Lookup",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "time_complexity": "O(n^2 * D)",
+      "space_complexity": "O(D)",
+      "approach": "Finds the first number whose digit-reversed value is missing from nums.",
+      "optimized_path": "optimized-solutions/EASY/4125-find-the-mirror-exception.py"
+    },
+    {
+      "id": 4134,
+      "title": "K-Step Array Simulation",
+      "slug": "k-step-array-simulation",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/4134-k-step-array-simulation.py",
+      "algorithm": "Direct k-Step Simulation",
+      "topics": [
+        "Array",
+        "Simulation"
+      ],
+      "time_complexity": "O(k * n)",
+      "space_complexity": "O(n)",
+      "approach": "Simulates simultaneous element updates for k iterations."
+    },
+    {
+      "id": 4139,
+      "title": "Longest Subsequence With Prime Differences I",
+      "slug": "longest-subsequence-with-prime-differences-i",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4139-longest-subsequence-with-prime-differences-i.cpp",
+      "algorithm": "Closed-Form Math",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Computes ceil(n / 2) directly via (n + 1) / 2."
+    },
+    {
+      "id": 6,
+      "title": "Zigzag Conversion",
+      "slug": "zigzag-conversion",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0006-zigzag-conversion.py",
+      "algorithm": "Row-Wise Simulation",
+      "topics": [
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Simulates oscillating row traversal and joins characters per row."
+    },
+    {
+      "id": 11,
+      "title": "Container With Most Water",
+      "slug": "container-with-most-water",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0011-container-with-most-water.py",
+      "algorithm": "Two Pointers Greedy",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Greedy"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Moves the shorter vertical boundary inward to maximize container area."
+    },
+    {
+      "id": 15,
+      "title": "3Sum",
+      "slug": "3sum",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0015-3sum.cpp",
+      "algorithm": "Sorting + Two Pointers",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "approach": "Sorts nums and solves two-sum per anchor while skipping duplicates."
+    },
+    {
+      "id": 22,
+      "title": "Generate Parentheses",
+      "slug": "generate-parentheses",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0022-generate-parentheses.py",
+      "algorithm": "Backtracking",
+      "topics": [
+        "String",
+        "Dynamic Programming",
+        "Backtracking",
+        "Bracket Sequences"
+      ],
+      "time_complexity": "O(4^n / sqrt(n))",
+      "space_complexity": "O(n)",
+      "approach": "Builds valid parenthesis strings maintaining open <= n and close <= open."
+    },
+    {
+      "id": 31,
+      "title": "Next Permutation",
+      "slug": "next-permutation",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0031-next-permutation.cpp",
+      "algorithm": "Lexicographic Pivot + Reverse",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Finds the rightmost ascent, swaps with the next larger suffix element, and reverses the suffix."
+    },
+    {
+      "id": 39,
+      "title": "Combination Sum",
+      "slug": "combination-sum",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0039-combination-sum.py",
+      "algorithm": "Backtracking (Unlimited Reuse)",
+      "topics": [
+        "Array",
+        "Backtracking"
+      ],
+      "time_complexity": "O(N^(T/M))",
+      "space_complexity": "O(T/M)",
+      "approach": "Explores include/skip branches allowing repeated candidate selection."
+    },
+    {
+      "id": 40,
+      "title": "Combination Sum II",
+      "slug": "combination-sum-ii",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0040-combination-sum-ii.py",
+      "algorithm": "Sorted Backtracking + Pruning",
+      "topics": [
+        "Array",
+        "Backtracking"
+      ],
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "approach": "Sorts candidates, skips same-level duplicates, and prunes values > target."
+    },
+    {
+      "id": 43,
+      "title": "Multiply Strings",
+      "slug": "multiply-strings",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0043-multiply-strings.py",
+      "algorithm": "Grade-School Digit Multiplication",
+      "topics": [
+        "Math",
+        "String",
+        "Simulation"
+      ],
+      "time_complexity": "O(n * m)",
+      "space_complexity": "O(n + m)",
+      "approach": "Accumulates pairwise digit products and carries into an output digit array."
+    },
+    {
+      "id": 46,
+      "title": "Permutations",
+      "slug": "permutations",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0046-permutations.py",
+      "algorithm": "Recursive Rotation Backtracking",
+      "topics": [
+        "Array",
+        "Backtracking"
+      ],
+      "time_complexity": "O(n * n!)",
+      "space_complexity": "O(n * n!)",
+      "approach": "Rotates each element out, permutes the remainder, and appends it."
+    },
+    {
+      "id": 47,
+      "title": "Permutations II",
+      "slug": "permutations-ii",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0047-permutations-ii.py",
+      "algorithm": "Iterative Insertion Deduplication",
+      "topics": [
+        "Array",
+        "Backtracking",
+        "Sorting"
+      ],
+      "time_complexity": "O(n * n!)",
+      "space_complexity": "O(n * n!)",
+      "approach": "Inserts each element into existing permutations up to its first duplicate position."
+    },
+    {
+      "id": 62,
+      "title": "Unique Paths",
+      "slug": "unique-paths",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0062-unique-paths.cpp",
+      "algorithm": "1D Rolling Dynamic Programming",
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Combinatorics"
+      ],
+      "time_complexity": "O(m * n)",
+      "space_complexity": "O(n)",
+      "approach": "Computes grid path counts row-by-row using a 1D DP array."
+    },
+    {
+      "id": 75,
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0075-sort-colors.cpp",
+      "algorithm": "Dutch National Flag (3-Way Partition)",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting",
+        "Quicksort",
+        "Bubble Sort"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Partitions 0s, 1s, and 2s in one pass using low, mid, and high pointers."
+    },
+    {
+      "id": 216,
+      "title": "Combination Sum III",
+      "slug": "combination-sum-iii",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0216-combination-sum-iii.py",
+      "algorithm": "Backtracking with Pruning",
+      "topics": [
+        "Array",
+        "Backtracking"
+      ],
+      "time_complexity": "O(C(9, k) * k)",
+      "space_complexity": "O(k)",
+      "approach": "Selects k distinct digits from 1..9 summing to n."
+    },
+    {
+      "id": 260,
+      "title": "Single Number III",
+      "slug": "single-number-iii",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0260-single-number-iii.cpp",
+      "algorithm": "Hash Map Frequency Counting",
+      "topics": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Counts occurrences in an unordered_map and collects elements with frequency 1.",
+      "optimized_path": "optimized-solutions/MEDIUM/0260-single-number-iii.cpp"
+    },
+    {
+      "id": 438,
+      "title": "Find All Anagrams in a String",
+      "slug": "find-all-anagrams-in-a-string",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0438-find-all-anagrams-in-a-string.cpp",
+      "algorithm": "Fixed Sliding Window Frequency Array",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Maintains 26-letter frequency vectors over a sliding window of size |p|."
+    },
+    {
+      "id": 567,
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0567-permutation-in-string.py",
+      "algorithm": "Fixed Sliding Window Hash Map",
+      "topics": [
+        "Hash Table",
+        "Two Pointers",
+        "String",
+        "Sliding Window"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Maintains character frequency dicts over a window of size |s1|."
+    },
+    {
+      "id": 633,
+      "title": "Sum of Square Numbers",
+      "slug": "sum-of-square-numbers",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0633-sum-of-square-numbers.cpp",
+      "algorithm": "Fermat's Two-Square Theorem",
+      "topics": [
+        "Math",
+        "Two Pointers",
+        "Binary Search"
+      ],
+      "time_complexity": "O(sqrt(c))",
+      "space_complexity": "O(1)",
+      "approach": "Checks that prime factors congruent to 3 mod 4 appear with even exponents."
+    },
+    {
+      "id": 784,
+      "title": "Letter Case Permutation",
+      "slug": "letter-case-permutation",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0784-letter-case-permutation.py",
+      "algorithm": "Backtracking",
+      "topics": [
+        "String",
+        "Backtracking",
+        "Bit Manipulation"
+      ],
+      "time_complexity": "O(n * 2^n)",
+      "space_complexity": "O(n * 2^n)",
+      "approach": "Branches between original and toggled case at each alphabetic character."
+    },
+    {
+      "id": 885,
+      "title": "Spiral Matrix III",
+      "slug": "spiral-matrix-iii",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0885-spiral-matrix-iii.cpp",
+      "algorithm": "Spiral Simulation",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "time_complexity": "O(max(rows, cols)^2)",
+      "space_complexity": "O(rows * cols)",
+      "approach": "Walks outward in expanding right-hand spiral steps, recording in-bounds cells."
+    },
+    {
+      "id": 921,
+      "title": "Minimum Add to Make Parentheses Valid",
+      "slug": "minimum-add-to-make-parentheses-valid",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0921-minimum-add-to-make-parentheses-valid.cpp",
+      "algorithm": "Greedy Balance Counter",
+      "topics": [
+        "String",
+        "Stack",
+        "Greedy",
+        "Bracket Sequences"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Tracks unmatched open and unmatched close parentheses in one pass."
+    },
+    {
+      "id": 950,
+      "title": "Reveal Cards In Increasing Order",
+      "slug": "reveal-cards-in-increasing-order",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/0950-reveal-cards-in-increasing-order.py",
+      "algorithm": "Reverse Simulation",
+      "topics": [
+        "Array",
+        "Queue",
+        "Sorting",
+        "Simulation"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(n)",
+      "approach": "Reconstructs deck order from largest to smallest by rotating the last card to front."
+    },
+    {
+      "id": 1190,
+      "title": "Reverse Substrings Between Each Pair of Parentheses",
+      "slug": "reverse-substrings-between-each-pair-of-parentheses",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/1190-reverse-substrings-between-each-pair-of-parentheses.py",
+      "algorithm": "Wormhole Portal Traversal",
+      "topics": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Precomputes matching parenthesis pairs and reverses traversal direction at portals."
+    },
+    {
+      "id": 1201,
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/1201-ugly-number-iii.py",
+      "algorithm": "Binary Search + Inclusion-Exclusion",
+      "topics": [
+        "Math",
+        "Binary Search",
+        "Combinatorics",
+        "Number Theory",
+        "Least Common Multiple",
+        "Euclidean Algorithm",
+        "Greatest Common Divisor",
+        "Inclusion-Exclusion Principle"
+      ],
+      "time_complexity": "O(log(2e9))",
+      "space_complexity": "O(1)",
+      "approach": "Counts multiples of a, b, c via inclusion-exclusion and binary searches the nth term."
+    },
+    {
+      "id": 1202,
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/1202-smallest-string-with-swaps.py",
+      "algorithm": "Union-Find + Counting Sort",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Sorting"
+      ],
+      "time_complexity": "O((V + E) * alpha(V) + V)",
+      "space_complexity": "O(V)",
+      "approach": "Groups swappable indices via DSU and places characters in sorted order per group."
+    },
+    {
+      "id": 1492,
+      "title": "The kth Factor of n",
+      "slug": "the-kth-factor-of-n",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/1492-the-kth-factor-of-n.py",
+      "algorithm": "Trial Division + Sort",
+      "topics": [
+        "Math",
+        "Number Theory",
+        "Prime Factorization"
+      ],
+      "time_complexity": "O(sqrt(n) log(sqrt(n)))",
+      "space_complexity": "O(sqrt(n))",
+      "approach": "Collects factor pairs up to sqrt(n), sorts them, and returns the kth."
+    },
+    {
+      "id": 1561,
+      "title": "Maximum Number of Coins You Can Get",
+      "slug": "maximum-number-of-coins-you-can-get",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/1561-maximum-number-of-coins-you-can-get.cpp",
+      "algorithm": "Sorting + Greedy Deque",
+      "topics": [
+        "Array",
+        "Math",
+        "Greedy",
+        "Sorting",
+        "Game Theory"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(n)",
+      "approach": "Sorts piles and greedily picks second-largest values from the back via a deque.",
+      "optimized_path": "optimized-solutions/MEDIUM/1561-maximum-number-of-coins-you-can-get.cpp"
+    },
+    {
+      "id": 1689,
+      "title": "Partitioning Into Minimum Number Of Deci-Binary Numbers",
+      "slug": "partitioning-into-minimum-number-of-deci-binary-numbers",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/1689-partitioning-into-minimum-number-of-deci-binary-numbers.py",
+      "algorithm": "Greedy Maximum Digit",
+      "topics": [
+        "String",
+        "Greedy"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Finds the maximum decimal digit in the string."
+    },
+    {
+      "id": 1769,
+      "title": "Minimum Number of Operations to Move All Balls to Each Box",
+      "slug": "minimum-number-of-operations-to-move-all-balls-to-each-box",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/1769-minimum-number-of-operations-to-move-all-balls-to-each-box.py",
+      "algorithm": "Prefix & Suffix Sweep",
+      "topics": [
+        "Array",
+        "String",
+        "Prefix Sum"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Accumulates left-to-right and right-to-left ball movement distances in two passes."
+    },
+    {
+      "id": 1828,
+      "title": "Queries on Number of Points Inside a Circle",
+      "slug": "queries-on-number-of-points-inside-a-circle",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/1828-queries-on-number-of-points-inside-a-circle.cpp",
+      "algorithm": "Squared Euclidean Distance Check",
+      "topics": [
+        "Array",
+        "Math",
+        "Geometry"
+      ],
+      "time_complexity": "O(q * p)",
+      "space_complexity": "O(q)",
+      "approach": "Counts points with squared distance <= r^2 for each query circle."
+    },
+    {
+      "id": 1992,
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/1992-find-all-groups-of-farmland.py",
+      "algorithm": "Matrix Corner Detection",
+      "topics": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Matrix"
+      ],
+      "time_complexity": "O(m * n)",
+      "space_complexity": "O(m * n)",
+      "approach": "Identifies top-left farmland corners and finds right/bottom boundaries via sentinel zeros."
+    },
+    {
+      "id": 2044,
+      "title": "Count Number of Maximum Bitwise-OR Subsets",
+      "slug": "count-number-of-maximum-bitwise-or-subsets",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/2044-count-number-of-maximum-bitwise-or-subsets.py",
+      "algorithm": "Subset Backtracking",
+      "topics": [
+        "Array",
+        "Backtracking",
+        "Bit Manipulation",
+        "Enumeration"
+      ],
+      "time_complexity": "O(2^n)",
+      "space_complexity": "O(n)",
+      "approach": "Computes total bitwise OR and counts subsets reaching that target OR."
+    },
+    {
+      "id": 2161,
+      "title": "Partition Array According to Given Pivot",
+      "slug": "partition-array-according-to-given-pivot",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/2161-partition-array-according-to-given-pivot.cpp",
+      "algorithm": "Two-Pass Three-Way Partition",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Simulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Places elements < pivot from left, > pivot from right, and fills pivot in between."
+    },
+    {
+      "id": 2221,
+      "title": "Find Triangular Sum of an Array",
+      "slug": "find-triangular-sum-of-an-array",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/2221-find-triangular-sum-of-an-array.py",
+      "algorithm": "Binomial Coefficients Mod 10",
+      "topics": [
+        "Array",
+        "Math",
+        "Simulation",
+        "Combinatorics",
+        "Number Theory"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Computes weighted sum of elements with C(n - 1, i) modulo 10."
+    },
+    {
+      "id": 2256,
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/2256-minimum-average-difference.py",
+      "algorithm": "Prefix / Suffix Sum Scan",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Tracks running left and right sums to find the index with minimum average difference."
+    },
+    {
+      "id": 2295,
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/2295-replace-elements-in-an-array.cpp",
+      "algorithm": "Reverse Operation Chaining",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Simulation"
+      ],
+      "time_complexity": "O(n + m)",
+      "space_complexity": "O(m)",
+      "approach": "Processes replacements backward in an unordered_map to map each initial value directly."
+    },
+    {
+      "id": 2396,
+      "title": "Strictly Palindromic Number",
+      "slug": "strictly-palindromic-number",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/2396-strictly-palindromic-number.cpp",
+      "algorithm": "Mathematical Proof / Constant Return",
+      "topics": [
+        "Math",
+        "Two Pointers",
+        "Brainteaser"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Returns false because n in base (n - 2) is '12' for all n >= 4."
+    },
+    {
+      "id": 2433,
+      "title": "Find The Original Array of Prefix Xor",
+      "slug": "find-the-original-array-of-prefix-xor",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/2433-find-the-original-array-of-prefix-xor.cpp",
+      "algorithm": "Adjacent Prefix XOR Inversion",
+      "topics": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Recovers arr[i] = pref[i] ^ pref[i - 1]."
+    },
+    {
+      "id": 2442,
+      "title": "Count Number of Distinct Integers After Reverse Operations",
+      "slug": "count-number-of-distinct-integers-after-reverse-operations",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/2442-count-number-of-distinct-integers-after-reverse-operations.py",
+      "algorithm": "Hash Set + String Reversal",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Counting"
+      ],
+      "time_complexity": "O(n * D)",
+      "space_complexity": "O(n)",
+      "approach": "Inserts each integer and its digit-reversed value into a set."
+    },
+    {
+      "id": 2523,
+      "title": "Closest Prime Numbers in Range",
+      "slug": "closest-prime-numbers-in-range",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/2523-closest-prime-numbers-in-range.py",
+      "algorithm": "Sieve of Eratosthenes",
+      "topics": [
+        "Math",
+        "Number Theory",
+        "Primality Test",
+        "Sieve Theory",
+        "Prime Number Sieve"
+      ],
+      "time_complexity": "O(R log log R)",
+      "space_complexity": "O(R)",
+      "approach": "Sieves primes up to right and scans adjacent primes in [left, right] for min gap."
+    },
+    {
+      "id": 2567,
+      "title": "Minimum Score by Changing Two Elements",
+      "slug": "minimum-score-by-changing-two-elements",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/2567-minimum-score-by-changing-two-elements.py",
+      "algorithm": "Order Statistics Selection",
+      "topics": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Finds 3 smallest and 3 largest elements with nsmallest/nlargest and checks 3 cases."
+    },
+    {
+      "id": 2914,
+      "title": "Minimum Number of Changes to Make Binary String Beautiful",
+      "slug": "minimum-number-of-changes-to-make-binary-string-beautiful",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/2914-minimum-number-of-changes-to-make-binary-string-beautiful.py",
+      "algorithm": "Pairwise Parity Check",
+      "topics": [
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Counts adjacent pairs of characters that differ across even-indexed pairs."
+    },
+    {
+      "id": 3561,
+      "title": "Resulting String After Adjacent Removals",
+      "slug": "resulting-string-after-adjacent-removals",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/3561-resulting-string-after-adjacent-removals.py",
+      "algorithm": "Stack Cancellation",
+      "topics": [
+        "String",
+        "Stack",
+        "Simulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Uses a stack to cancel cyclic-adjacent lowercase letters."
+    },
+    {
+      "id": 3693,
+      "title": "Climbing Stairs II",
+      "slug": "climbing-stairs-ii",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/3693-climbing-stairs-ii.py",
+      "algorithm": "Top-Down Memoized DP",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Memoizes minimum jump cost over 1, 2, or 3 step transitions."
+    },
+    {
+      "id": 3732,
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/3732-maximum-product-of-three-elements-after-one-replacement.py",
+      "algorithm": "Top-2 Magnitude Greedy",
+      "topics": [
+        "Array",
+        "Math",
+        "Greedy",
+        "Sorting"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Finds the two largest absolute values and multiplies by 10^5."
+    },
+    {
+      "id": 3738,
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py",
+      "algorithm": "Prefix & Suffix Run DP",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Computes non-decreasing runs ending/starting at each index and bridges single gaps."
+    },
+    {
+      "id": 3760,
+      "title": "Maximum Substrings With Distinct Start",
+      "slug": "maximum-substrings-with-distinct-start",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/3760-maximum-substrings-with-distinct-start.py",
+      "algorithm": "Distinct Character Count",
+      "topics": [
+        "Hash Table",
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Counts unique characters via len(set(s))."
+    },
+    {
+      "id": 3872,
+      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+      "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py",
+      "algorithm": "Difference-Array Prefix/Suffix DP",
+      "topics": [
+        "Array",
+        "Enumeration"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Finds equal-difference runs around each index and merges across one replaced element."
+    },
+    {
+      "id": 3946,
+      "title": "Maximum Number of Items From Sale I",
+      "slug": "maximum-number-of-items-from-sale-i",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/3946-maximum-number-of-items-from-sale-i.py",
+      "algorithm": "Multiple Counting + 0/1 Knapsack",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy"
+      ],
+      "time_complexity": "O(F log F + n * budget)",
+      "space_complexity": "O(F + budget)",
+      "approach": "Precomputes divisor-chain gains and runs 0/1 knapsack over budget."
+    },
+    {
+      "id": 3947,
+      "title": "Maximum Number of Items From Sale II",
+      "slug": "maximum-number-of-items-from-sale-ii",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/3947-maximum-number-of-items-from-sale-ii.py",
+      "algorithm": "Min-Heap Greedy + Divisor Counting",
+      "topics": [
+        "Array",
+        "Greedy",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ],
+      "time_complexity": "O(F log F + n log n)",
+      "space_complexity": "O(F + n)",
+      "approach": "Greedily buys cheapest multiplier deals with a min-heap before buying single items."
+    },
+    {
+      "id": 3983,
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/3983-subsequence-after-one-replacement.py",
+      "algorithm": "Prefix & Suffix Subsequence Matching",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "time_complexity": "O(n + m)",
+      "space_complexity": "O(n)",
+      "approach": "Precomputes earliest prefix and latest suffix match positions to test one-char replacement."
+    },
+    {
+      "id": 4084,
+      "title": "Last Visited Cell in a Directional Grid",
+      "slug": "last-visited-cell-in-a-directional-grid",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4084-last-visited-cell-in-a-directional-grid.cpp",
+      "algorithm": "Grid Walk Simulation",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "time_complexity": "O(m * n)",
+      "space_complexity": "O(m * n)",
+      "approach": "Follows directional arrows while tracking visited cells until exit or revisit."
+    },
+    {
+      "id": 4093,
+      "title": "Maximize Sum After At Most K Digit Rearrangements",
+      "slug": "maximize-sum-after-at-most-k-digit-rearrangements",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/4093-maximize-sum-after-at-most-k-digit-rearrangements.py",
+      "algorithm": "Greedy Digit Sort Gains",
+      "topics": [
+        "Array",
+        "Greedy",
+        "Sorting",
+        "Math"
+      ],
+      "time_complexity": "O(n * D log D + n log n)",
+      "space_complexity": "O(n)",
+      "approach": "Computes max digit-rearrangement gain per number and adds the top k gains."
+    },
+    {
+      "id": 4102,
+      "title": "Count Valid Substrings I",
+      "slug": "count-valid-substrings-i",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4102-count-valid-substrings-i.cpp",
+      "algorithm": "Sliding Window Substring Count",
+      "topics": [
+        "String",
+        "Enumeration"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Advances left past 'abc' occurrences and accumulates valid ending subarrays."
+    },
+    {
+      "id": 4103,
+      "title": "Remove Elements by Type and Color",
+      "slug": "remove-elements-by-type-and-color",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4103-remove-elements-by-type-and-color.cpp",
+      "algorithm": "Run-Length Stack",
+      "topics": [
+        "Array",
+        "Stack"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Merges adjacent matching (type, color) runs on a stack and pops completed groups."
+    },
+    {
+      "id": 4106,
+      "title": "Find Mismatched Segments Between Two Strings",
+      "slug": "find-mismatched-segments-between-two-strings",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/4106-find-mismatched-segments-between-two-strings.py",
+      "algorithm": "Two-String Segment Scan",
+      "topics": [
+        "String"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Collects maximal contiguous intervals where s1[i] != s2[i]."
+    },
+    {
+      "id": 4107,
+      "title": "Count Valid Suffix Sorts I",
+      "slug": "count-valid-suffix-sorts-i",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/4107-count-valid-suffix-sorts-i.py",
+      "algorithm": "Suffix Frequency & Monotonicity Scan",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Counting"
+      ],
+      "time_complexity": "O(n + V)",
+      "space_complexity": "O(V)",
+      "approach": "Scans non-increasing suffixes while maintaining element difference counts."
+    },
+    {
+      "id": 4113,
+      "title": "Game of Divisible Sums",
+      "slug": "game-of-divisible-sums",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/4113-game-of-divisible-sums.py",
+      "algorithm": "Space-Optimized Game DP",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Game Theory"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Computes minimax score difference backward choosing 1 or 2 elements."
+    },
+    {
+      "id": 4117,
+      "title": "Minimum Range After Sum Operations",
+      "slug": "minimum-range-after-sum-operations",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4117-minimum-range-after-sum-operations.cpp",
+      "algorithm": "Sorting Case Analysis",
+      "topics": [
+        "Math",
+        "Sorting",
+        "Greedy"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Sorts the three integers and compares initial range vs range after replacing max with a + b."
+    },
+    {
+      "id": 4118,
+      "title": "Minimum Operations to Make Mountain Array I",
+      "slug": "minimum-operations-to-make-mountain-array-i",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4118-minimum-operations-to-make-mountain-array-i.cpp",
+      "algorithm": "Prefix/Suffix Value-State DP",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "time_complexity": "O(n * V)",
+      "space_complexity": "O(n * V)",
+      "approach": "Computes min cost to reach each value at index i from left and right, then maximizes peak."
+    },
+    {
+      "id": 4121,
+      "title": "Minimum Cost to Make All Array Elements Equal",
+      "slug": "minimum-cost-to-make-all-array-elements-equal",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4121-minimum-cost-to-make-all-array-elements-equal.cpp",
+      "algorithm": "Contiguous Plateau Cost Scan",
+      "topics": [
+        "Array",
+        "Greedy"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Evaluates cost of propagating each interior equal-value plateau to both ends."
+    },
+    {
+      "id": 4122,
+      "title": "Earliest Signal Activation Times",
+      "slug": "earliest-signal-activation-times",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4122-earliest-signal-activation-times.cpp",
+      "algorithm": "Multi-Signal Dijkstra",
+      "topics": [
+        "Graph Theory",
+        "Heap (Priority Queue)",
+        "Shortest Path"
+      ],
+      "time_complexity": "O((V + E) log V)",
+      "space_complexity": "O(V + E)",
+      "approach": "Processes earliest arrival times in a min-heap until each node gathers requiredSignals."
+    },
+    {
+      "id": 4126,
+      "title": "Count Valid K-Distance Strings",
+      "slug": "count-valid-k-distance-strings",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/4126-count-valid-k-distance-strings.py",
+      "algorithm": "Modular Exponentiation",
+      "topics": [
+        "Math",
+        "Combinatorics",
+        "String"
+      ],
+      "time_complexity": "O(log n)",
+      "space_complexity": "O(1)",
+      "approach": "Computes 26^k * 25^(n - k) mod (10^9 + 7)."
+    },
+    {
+      "id": 4127,
+      "title": "Maximum Billboard Revenue",
+      "slug": "maximum-billboard-revenue",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/4127-maximum-billboard-revenue.py",
+      "algorithm": "Binary Search + State DP",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Dynamic Programming"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(n)",
+      "approach": "Tracks normal and boosted billboard states using bisect_right for gap constraints."
+    },
+    {
+      "id": 4130,
+      "title": "Time Needed to Receive Candy",
+      "slug": "time-needed-to-receive-candy",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4130-time-needed-to-receive-candy.cpp",
+      "algorithm": "Greedy Batch Simulation",
+      "topics": [
+        "Math",
+        "Simulation",
+        "Greedy"
+      ],
+      "time_complexity": "O(numChildren)",
+      "space_complexity": "O(1)",
+      "approach": "Simulates 5-minute rounds with up to 4 adults reducing capacity."
+    },
+    {
+      "id": 4131,
+      "title": "Decrypt the Message",
+      "slug": "decrypt-the-message",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4131-decrypt-the-message.cpp",
+      "algorithm": "Token Parsing + Caesar Shift",
+      "topics": [
+        "String",
+        "Simulation"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Parses shift counts after '#' and shifts each word backward mod 26."
+    },
+    {
+      "id": 4132,
+      "title": "Valid Prefix Sum Rearrangement",
+      "slug": "valid-prefix-sum-rearrangement",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4132-valid-prefix-sum-rearrangement.cpp",
+      "algorithm": "Sorting + Single-Swap Avoidance",
+      "topics": [
+        "Array",
+        "Greedy",
+        "Sorting",
+        "Prefix Sum"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(1)",
+      "approach": "Sorts nums and swaps away the element that causes prefix sum == k."
+    },
+    {
+      "id": 4135,
+      "title": "Minimum Steps to Target Cell",
+      "slug": "minimum-steps-to-target-cell",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/4135-minimum-steps-to-target-cell.py",
+      "algorithm": "Multi-Source BFS",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Breadth-First Search",
+        "Bit Manipulation"
+      ],
+      "time_complexity": "O(m * n)",
+      "space_complexity": "O(m * n)",
+      "approach": "Seeds BFS from boundary-exiting cells and finds shortest directed path to target."
+    },
+    {
+      "id": 4136,
+      "title": "Minimum Operations to Make Array Palindromic",
+      "slug": "minimum-operations-to-make-array-palindromic",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/4136-minimum-operations-to-make-array-palindromic.py",
+      "algorithm": "Union-Find Mirror Equivalence",
+      "topics": [
+        "Array",
+        "Union-Find",
+        "Two Pointers"
+      ],
+      "time_complexity": "O(n * alpha(n))",
+      "space_complexity": "O(n)",
+      "approach": "Unites mirrored pairs (nums[i], nums[-1 - i]) and counts distinct unions needed."
+    },
+    {
+      "id": 4140,
+      "title": "Count Pairs With Equal Digit Sum and Index Gap",
+      "slug": "count-pairs-with-equal-digit-sum-and-index-gap",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4140-count-pairs-with-equal-digit-sum-and-index-gap.cpp",
+      "algorithm": "Digit-Sum Frequency Array",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Math"
+      ],
+      "time_complexity": "O(n * log10(M))",
+      "space_complexity": "O(1)",
+      "approach": "Counts prior elements at distance >= d sharing the same digit sum."
+    },
+    {
+      "id": 4141,
+      "title": "Longest Subsequence With Prime Differences II",
+      "slug": "longest-subsequence-with-prime-differences-ii",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4141-longest-subsequence-with-prime-differences-ii.cpp",
+      "algorithm": "Sieve Bitset + Quadratic DP",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Number Theory"
+      ],
+      "time_complexity": "O(N log log N + n^2)",
+      "space_complexity": "O(N + n)",
+      "approach": "Precomputes primes up to 1e7 with a static bitset and runs O(n^2) subsequence DP."
+    },
+    {
+      "id": 37,
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/0037-sudoku-solver.cpp",
+      "algorithm": "Constraint Backtracking",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Backtracking",
+        "Matrix",
+        "Algorithm X",
+        "Dancing Links"
+      ],
+      "time_complexity": "O(9^(empty))",
+      "space_complexity": "O(empty)",
+      "approach": "Recursively places digits '1'-'9' in empty cells checking row, column, and 3x3 box."
+    },
+    {
+      "id": 68,
+      "title": "Text Justification",
+      "slug": "text-justification",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/0068-text-justification.cpp",
+      "algorithm": "Greedy Line Packing",
+      "topics": [
+        "Array",
+        "String",
+        "Simulation"
+      ],
+      "time_complexity": "O(n * maxWidth)",
+      "space_complexity": "O(n * maxWidth)",
+      "approach": "Packs words per line and distributes spaces evenly or left-aligned on the last line."
+    },
+    {
+      "id": 123,
+      "title": "Best Time to Buy and Sell Stock III",
+      "slug": "best-time-to-buy-and-sell-stock-iii",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/0123-best-time-to-buy-and-sell-stock-iii.cpp",
+      "algorithm": "Prefix-Suffix Profit Split",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Precomputes suffix max single-trade profit and combines with running prefix profit."
+    },
+    {
+      "id": 458,
+      "title": "Poor Pigs",
+      "slug": "poor-pigs",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/0458-poor-pigs.cpp",
+      "algorithm": "Information-Theoretic Logarithm",
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Combinatorics"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Computes ceil(log(buckets) / log(states)) via floating-point logarithm.",
+      "optimized_path": "optimized-solutions/HARD/0458-poor-pigs.cpp"
+    },
+    {
+      "id": 761,
+      "title": "Special Binary String",
+      "slug": "special-binary-string",
+      "difficulty": "HARD",
+      "language": "Python",
+      "path": "HARD/0761-special-binary-string.py",
+      "algorithm": "Recursive Divide & Sort",
+      "topics": [
+        "String",
+        "Divide and Conquer",
+        "Sorting"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(n)",
+      "approach": "Decomposes into irreducible special substrings, recurses inside, and sorts descending."
+    },
+    {
+      "id": 1526,
+      "title": "Minimum Number of Increments on Subarrays to Form a Target Array",
+      "slug": "minimum-number-of-increments-on-subarrays-to-form-a-target-array",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array.cpp",
+      "algorithm": "Greedy Positive Difference Sum",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Stack",
+        "Greedy",
+        "Monotonic Stack"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Sums target[0] plus all positive step increases target[i] - target[i - 1]."
+    },
+    {
+      "id": 2076,
+      "title": "Process Restricted Friend Requests",
+      "slug": "process-restricted-friend-requests",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/2076-process-restricted-friend-requests.cpp",
+      "algorithm": "Union-Find with Restriction Check",
+      "topics": [
+        "Union-Find",
+        "Graph Theory"
+      ],
+      "time_complexity": "O(Q * (alpha(n) + R))",
+      "space_complexity": "O(n + Q)",
+      "approach": "Checks each restriction against candidate DSU components before merging."
+    },
+    {
+      "id": 3266,
+      "title": "Final Array State After K Multiplication Operations II",
+      "slug": "final-array-state-after-k-multiplication-operations-ii",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/3266-final-array-state-after-k-multiplication-operations-ii.cpp",
+      "algorithm": "Min-Heap + Modular Exponentiation",
+      "topics": [
+        "Array",
+        "Heap (Priority Queue)",
+        "Simulation"
+      ],
+      "time_complexity": "O(n log n + n log k)",
+      "space_complexity": "O(n)",
+      "approach": "Simulates min-heap multiplications until balanced, then distributes remaining powers via fast pow."
+    },
+    {
+      "id": 4081,
+      "title": "Prime Subset Selection II",
+      "slug": "prime-subset-selection-ii",
+      "difficulty": "HARD",
+      "language": "Python",
+      "path": "HARD/4081-prime-subset-selection-ii.py",
+      "algorithm": "Sieve + 0/1 Subset Knapsack DP",
+      "topics": [
+        "Dynamic Programming",
+        "Number Theory",
+        "Math"
+      ],
+      "time_complexity": "O(L log log L + P * s^2)",
+      "space_complexity": "O(s^2)",
+      "approach": "Sieves primes up to min(n, s) and stores lexicographically best subset tuples per sum."
+    },
+    {
+      "id": 4105,
+      "title": "Repeated String Match II",
+      "slug": "repeated-string-match-ii",
+      "difficulty": "HARD",
+      "language": "Python",
+      "path": "HARD/4105-repeated-string-match-ii.py",
+      "algorithm": "Bounded Repetition Substring Check",
+      "topics": [
+        "Math",
+        "String",
+        "String Matching",
+        "Number Theory"
+      ],
+      "time_complexity": "O((|a| + |b|) * min(x, |a|))",
+      "space_complexity": "O(|a| * min(x, |a|) + |b| * y)",
+      "approach": "Caps repetition count using modular periodicity and tests substring inclusion."
+    },
+    {
+      "id": 4109,
+      "title": "Count Valid Suffix Sorts II",
+      "slug": "count-valid-suffix-sorts-ii",
+      "difficulty": "HARD",
+      "language": "Python",
+      "path": "HARD/4109-count-valid-suffix-sorts-ii.py",
+      "algorithm": "Z-Algorithm + Sliding Window Frequency",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Sliding Window",
+        "Rolling Hash",
+        "String Matching",
+        "Counting",
+        "Hash Function"
+      ],
+      "time_complexity": "O(n + m + V)",
+      "space_complexity": "O(n + m + V)",
+      "approach": "Combines Z-array prefix matches, descending suffix runs, and sliding window multiset balance."
+    },
+    {
+      "id": 4114,
+      "title": "Count Consistent Subarrays II",
+      "slug": "count-consistent-subarrays-ii",
+      "difficulty": "HARD",
+      "language": "Python",
+      "path": "HARD/4114-count-consistent-subarrays-ii.py",
+      "algorithm": "Monotonic Stack + Bitwise-AND States + Binary Search",
+      "topics": [
+        "Array",
+        "Bit Manipulation",
+        "Monotonic Stack",
+        "Binary Search"
+      ],
+      "time_complexity": "O(n log B log n)",
+      "space_complexity": "O(n)",
+      "approach": "Intersects distinct bitwise-AND suffix intervals with monotonic-min intervals via binary search."
+    },
+    {
+      "id": 4119,
+      "title": "Minimum Set Bits in a Valid Integer",
+      "slug": "minimum-set-bits-in-a-valid-integer",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/4119-minimum-set-bits-in-a-valid-integer.cpp",
+      "algorithm": "Sliding Window + SOS Bitmask DP",
+      "topics": [
+        "Array",
+        "Bit Manipulation",
+        "Dynamic Programming",
+        "Sliding Window"
+      ],
+      "time_complexity": "O(n * B + B * 2^B)",
+      "space_complexity": "O(2^B)",
+      "approach": "Marks k-window common bitmasks, propagates supersets via SOS DP, and picks min-popcount complement."
+    },
+    {
+      "id": 4128,
+      "title": "Weighted Range Sum Queries",
+      "slug": "weighted-range-sum-queries",
+      "difficulty": "HARD",
+      "language": "Python",
+      "path": "HARD/4128-weighted-range-sum-queries.py",
+      "algorithm": "Dual Fenwick Trees (BIT)",
+      "topics": [
+        "Array",
+        "Binary Indexed Tree"
+      ],
+      "time_complexity": "O((n + q) log n)",
+      "space_complexity": "O(n)",
+      "approach": "Maintains BITs for sum(v) and sum((i + 1) * v) to answer point updates and weighted range sums."
+    },
+    {
+      "id": 4133,
+      "title": "Longest Mirror Subsequence",
+      "slug": "longest-mirror-subsequence",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/4133-longest-mirror-subsequence.cpp",
+      "algorithm": "Bitset Subset-Sum DP",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Bit Manipulation"
+      ],
+      "time_complexity": "O(n * K * W)",
+      "space_complexity": "O(K * W)",
+      "approach": "Maintains reachable subset sums of length k from left and right using bitsets at each split."
+    },
+    {
+      "id": 4137,
+      "title": "Sort Array Using Prefix Reversals II",
+      "slug": "sort-array-using-prefix-reversals-ii",
+      "difficulty": "HARD",
+      "language": "Python",
+      "path": "HARD/4137-sort-array-using-prefix-reversals-ii.py",
+      "algorithm": "Dijkstra on Permutation Graph",
+      "topics": [
+        "Array",
+        "Graph Theory",
+        "Heap (Priority Queue)",
+        "Shortest Path"
+      ],
+      "time_complexity": "O(n! * m * log(n!))",
+      "space_complexity": "O(n!)",
+      "approach": "Runs Dijkstra over array states using weighted prefix reversal transitions."
+    },
+    {
+      "id": 4142,
+      "title": "Smallest Balanced Split Queries",
+      "slug": "smallest-balanced-split-queries",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/4142-smallest-balanced-split-queries.cpp",
+      "algorithm": "Character Interval Endpoint Median",
+      "topics": [
+        "String",
+        "Sorting",
+        "Enumeration"
+      ],
+      "time_complexity": "O(|s| + Q * A log A)",
+      "space_complexity": "O(Q)",
+      "approach": "Sorts first/last occurrence positions for queried alphabet range and tests midpoint separation."
+    }
+  ]
+}
