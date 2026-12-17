@@ -170,7 +170,7 @@ def render_topics_section(records: list[dict]) -> str:
             )
 
     lines = [
-        f"Verified LeetCode topic tags represented across the {len(records)} solutions ({len(topic_counts)} distinct tags):",
+        f"Topics across my {len(records)} solved problems ({len(topic_counts)} tags from LeetCode):",
         "",
         "| Topic | Count | Sample Solutions |",
         "| --- | ---: | --- |",
@@ -191,7 +191,7 @@ def render_index_section(records: list[dict]) -> str:
         sections.append(f"### {diff} ({len(subset)})")
         sections.append("")
         sections.append("<details>")
-        sections.append(f"<summary>View all {len(subset)} {diff.title()} solutions</summary>")
+        sections.append(f"<summary>Show all {len(subset)} {diff.title()} solutions</summary>")
         sections.append("")
         sections.append(
             "| ID | Problem | Language | Algorithm / Topic | Solution | Time | Space |"

@@ -4,16 +4,16 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-THARUN__DEV__666-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/THARUN_DEV_666/)
 
-A structured archive of my exact accepted **LeetCode** submissions in **C++** and **Python**, paired with separate asymptotic optimization implementations, verified complexity metadata, automated repository validation, and continuous integration checks.
+This is my personal LeetCode log — every problem I've solved so far in **C++** and **Python**, saved as the exact code I submitted and got Accepted with on LeetCode.
 
-- **GitHub Repository:** [DevInCode-pro/Leetcode-Journey](https://github.com/DevInCode-pro/Leetcode-Journey)
-- **LeetCode Profile:** [THARUN_DEV_666](https://leetcode.com/u/THARUN_DEV_666/)
+- **GitHub:** [DevInCode-pro/Leetcode-Journey](https://github.com/DevInCode-pro/Leetcode-Journey)
+- **LeetCode:** [THARUN_DEV_666](https://leetcode.com/u/THARUN_DEV_666/)
 
-> **Exact Submission Policy:** Every file under `EASY/`, `MEDIUM/`, and `HARD/` is preserved **100% byte-for-byte identical** to the accepted submission on LeetCode. Separate improved algorithms live exclusively under [`optimized-solutions/`](./optimized-solutions).
+I keep my original accepted code untouched inside `EASY/`, `MEDIUM/`, and `HARD/` so this repo reflects how I actually solved each problem at the time. Whenever I revisit an older solution and come up with a faster or cleaner approach, I add that separate version under [`optimized-solutions/`](./optimized-solutions) and compare the two in [docs/optimizations.md](./docs/optimizations.md).
 
 ---
 
-## Repository Statistics
+## Stats at a Glance
 
 <!-- BEGIN:STATS -->
 | Metric | Count | Share |
@@ -29,7 +29,7 @@ A structured archive of my exact accepted **LeetCode** submissions in **C++** an
 
 ---
 
-## Difficulty Distribution
+## Difficulty Breakdown
 
 <!-- BEGIN:DIFFICULTY -->
 | Difficulty | Problems | C++ | Python | Share | Distribution |
@@ -41,7 +41,7 @@ A structured archive of my exact accepted **LeetCode** submissions in **C++** an
 
 ---
 
-## Language Distribution
+## Languages Used
 
 <!-- BEGIN:LANGUAGES -->
 | Language | Solutions | Share | Distribution |
@@ -52,35 +52,33 @@ A structured archive of my exact accepted **LeetCode** submissions in **C++** an
 
 ---
 
-## Problem-Solving Progress
+## Progress Log
 
-This repository tracks verified accepted submissions synchronized from [THARUN_DEV_666](https://leetcode.com/u/THARUN_DEV_666/):
-
-- **2026-12-15:** Initial repository archive published with 162 accepted solutions (79 Easy, 66 Medium, 17 Hard).
-- **2026-12-16:** Added 2 Medium solutions (`2044`, `3738`) — 164 solutions total.
-- **2026-12-17:** Added 2 Medium solutions (`1689`, `3872`) — 166 solutions total — along with automated indexing, complexity metadata, separate [`optimized-solutions/`](./optimized-solutions), unit tests, and GitHub Actions CI while preserving all 166 original files byte-for-byte.
+- **2026-12-15:** Started the repo by importing my first 162 accepted solutions (79 Easy, 66 Medium, 17 Hard).
+- **2026-12-16:** Added 2 more Medium solutions (`2044`, `3738`) — 164 total.
+- **2026-12-17:** Added 2 more Medium solutions (`1689`, `3872`) — 166 total — and added automated README generation, complexity notes, unit tests, GitHub Actions checks, and separate [`optimized-solutions/`](./optimized-solutions) while keeping all 166 original files byte-for-byte untouched.
 
 ---
 
-## Repository Structure
+## What's Inside
 
 ```text
 Leetcode-Journey/
-├── EASY/                         # Exact accepted Easy submissions (byte-for-byte untouched)
-├── MEDIUM/                       # Exact accepted Medium submissions (byte-for-byte untouched)
-├── HARD/                         # Exact accepted Hard submissions (byte-for-byte untouched)
-├── optimized-solutions/          # Separate asymptotically improved alternatives (verified locally/CI)
+├── EASY/                         # My exact accepted Easy submissions (untouched)
+├── MEDIUM/                       # My exact accepted Medium submissions (untouched)
+├── HARD/                         # My exact accepted Hard submissions (untouched)
+├── optimized-solutions/          # Separate improved versions when I revisited a problem
 ├── metadata/
-│   └── solutions.json            # Canonical per-problem metadata (topics, algorithm, Big-O)
+│   └── solutions.json            # Problem IDs, topics, algorithms, and complexities
 ├── docs/
-│   ├── optimizations.md          # Side-by-side original vs. optimized complexity analysis
-│   └── modifications.md          # Byte-for-byte preservation record & audit observations
+│   ├── optimizations.md          # Notes comparing original vs. optimized approaches
+│   └── modifications.md          # Preservation record & code-review notes
 ├── scripts/
-│   ├── generate_readme.py        # Idempotent README stats, topics, and index generator
-│   └── validate_repository.py    # Structural, metadata, syntax, and C++ validator
+│   ├── generate_readme.py        # Rebuilds stats, topic counts, and tables in README.md
+│   └── validate_repository.py    # Checks file naming, metadata, syntax, and C++ builds
 ├── tests/
-│   ├── cpp_preamble.hpp          # LeetCode type definitions for standalone C++ checks
-│   └── test_repository.py        # Unit tests for originals, optimizations, and tooling
+│   ├── cpp_preamble.hpp          # LeetCode types/headers for local & CI C++ checks
+│   └── test_repository.py        # Tests for originals, optimized solutions, and scripts
 ├── .github/
 │   ├── workflows/quality-checks.yml
 │   ├── ISSUE_TEMPLATE/
@@ -95,7 +93,7 @@ Leetcode-Journey/
 ## Topics Covered
 
 <!-- BEGIN:TOPICS -->
-Verified LeetCode topic tags represented across the 166 solutions (55 distinct tags):
+Topics across my 166 solved problems (55 tags from LeetCode):
 
 | Topic | Count | Sample Solutions |
 | --- | ---: | --- |
@@ -158,15 +156,15 @@ Verified LeetCode topic tags represented across the 166 solutions (55 distinct t
 
 ---
 
-## Solution Index
+## All Solutions
 
-Each table below is generated directly from [`metadata/solutions.json`](./metadata/solutions.json) and reflects the **actual algorithm and complexity** of each preserved accepted file. Problems marked with `(opt)` also have a separate optimized implementation under [`optimized-solutions/`](./optimized-solutions).
+Every row below is generated from [`metadata/solutions.json`](./metadata/solutions.json) and matches the actual algorithm and Big-O complexity of my submitted file. Problems marked with `(opt)` also have a separate improved version in [`optimized-solutions/`](./optimized-solutions).
 
 <!-- BEGIN:INDEX -->
 ### EASY (79)
 
 <details>
-<summary>View all 79 Easy solutions</summary>
+<summary>Show all 79 Easy solutions</summary>
 
 | ID | Problem | Language | Algorithm / Topic | Solution | Time | Space |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -255,7 +253,7 @@ Each table below is generated directly from [`metadata/solutions.json`](./metada
 ### MEDIUM (70)
 
 <details>
-<summary>View all 70 Medium solutions</summary>
+<summary>Show all 70 Medium solutions</summary>
 
 | ID | Problem | Language | Algorithm / Topic | Solution | Time | Space |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -335,7 +333,7 @@ Each table below is generated directly from [`metadata/solutions.json`](./metada
 ### HARD (17)
 
 <details>
-<summary>View all 17 Hard solutions</summary>
+<summary>Show all 17 Hard solutions</summary>
 
 | ID | Problem | Language | Algorithm / Topic | Solution | Time | Space |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -362,23 +360,23 @@ Each table below is generated directly from [`metadata/solutions.json`](./metada
 
 ---
 
-## Learning Philosophy
+## Why I Keep My First Accepted Code
 
-Every submission under `EASY/`, `MEDIUM/`, and `HARD/` is preserved verbatim as an honest checkpoint of how the problem was solved on LeetCode. Keeping improved implementations separately in [`optimized-solutions/`](./optimized-solutions) preserves full authenticity while showcasing algorithmic refinement.
+Not every file in `EASY/`, `MEDIUM/`, or `HARD/` is the textbook optimal solution — some are brute-force passes or contest code that got Accepted under pressure. Keeping those first accepted submissions untouched (and putting cleaner/faster rewrites in [`optimized-solutions/`](./optimized-solutions)) makes it easy to track how my problem-solving has improved over time.
 
 ---
 
-## Contribution and Maintenance
+## Adding New Solutions
 
-1. Add exact accepted submissions under `EASY/`, `MEDIUM/`, or `HARD/` using `<4-digit-id>-<slug>.<cpp|py>`.
-2. Register the solution in [`metadata/solutions.json`](./metadata/solutions.json).
-3. Run the automated maintenance suite before committing:
+1. Drop the exact accepted file into `EASY/`, `MEDIUM/`, or `HARD/` named as `<4-digit-id>-<slug>.<cpp|py>`.
+2. Add its entry to [`metadata/solutions.json`](./metadata/solutions.json).
+3. Run the scripts to update the README and check everything before committing:
    ```bash
    python scripts/generate_readme.py
    python scripts/validate_repository.py --cpp
    python -m unittest discover -s tests -v
    ```
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md) for conventions and pull request guidelines.
+More details are in [CONTRIBUTING.md](./CONTRIBUTING.md).
 
-> **Copyright Notice:** The [MIT License](./LICENSE) covers only the original solution code, tooling, and documentation in this repository. LeetCode problem statements are not reproduced and remain the property of LeetCode.
+> **Note on Licensing:** The [MIT License](./LICENSE) applies only to my solution code, scripts, and notes here. LeetCode problem statements belong to LeetCode and aren't copied into this repo.
