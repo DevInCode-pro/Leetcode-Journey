@@ -1,6 +1,3 @@
-from itertools import repeat
-
-
 class Solution:
     def findFarmland(self, land: list[list[int]]) -> list[list[int]]:
         cols = list(zip(*land, repeat(0)))
@@ -10,3 +7,4 @@ class Solution:
             for r, row in enumerate(rows)
             for c, col in enumerate(cols)
             if row[c-1] < row[c] > col[r-1]]
+        

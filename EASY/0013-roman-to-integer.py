@@ -17,3 +17,11 @@ class Solution:
             else:
                 tot=tot+(roman[A])
         return tot + (roman[s[-1]])
+
+
+
+
+        
+        
+
+        

@@ -1,9 +1,5 @@
-from itertools import pairwise
-from math import nan
-
-
 class Solution:
-    def longestArithmetic(self, nums: list[int]) -> int:
+    def longestArithmetic(self, nums: List[int]) -> int:
         d = [nan, *(b - a for a, b in pairwise(nums)), nan]  # sentinels
         m = len(d)
 
@@ -23,3 +19,4 @@ class Solution:
             ans = max(ans, l + 2 + r)
 
         return min(ans, len(nums) - 1) + 1
+        

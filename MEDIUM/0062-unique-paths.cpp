@@ -12,6 +12,6 @@ public:
         }
 
         return aboveRow[n - 1];
-
+        
     }
 };

@@ -22,3 +22,4 @@ class Solution:
                 suffixSum += i
 
         return distances
+        

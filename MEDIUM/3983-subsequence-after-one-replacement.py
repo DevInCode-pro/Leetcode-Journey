@@ -19,3 +19,4 @@ class Solution:
                 suf[k] = j
 
         return any(pre[p] < suf[p + 1] for p in range(n))
+        

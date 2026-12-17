@@ -1,6 +1,3 @@
-from collections import deque
-
-
 class Solution:
     def minStepsToTarget(self, grid: list[list[int]], target: list[int]) -> int:
         m,n=len(grid),len(grid[0])
@@ -25,3 +22,25 @@ class Solution:
                     dist[nr][nc]=dist[r][c]+1
                     q.append((nr,nc))
         return -1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

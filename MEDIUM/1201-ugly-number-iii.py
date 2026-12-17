@@ -1,7 +1,3 @@
-from bisect import bisect_left
-from math import lcm
-
-
 class Solution:
     def nthUglyNumber(self, n: int, a: int, b: int, c: int) -> int:
         ab, bc, ac, abc = lcm(a, b), lcm(b, c), lcm(a, c), lcm(lcm(a, b), c)
@@ -13,3 +9,4 @@ class Solution:
         hi = min(n * min(a, b, c), 2 * 10**9) + 1
 
         return bisect_left(range(lo, hi), n, key=freq) + lo
+        

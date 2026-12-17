@@ -6,7 +6,7 @@ class Solution:
         return self._count_subsets(nums, 0, 0, max_or_value)
 
     def _count_subsets(
-        self, nums: list[int], index: int, current_or: int, target_or: int
+        self, nums: List[int], index: int, current_or: int, target_or: int
     ) -> int:
         # Base case: reached the end of the array
         if index == len(nums):
@@ -24,3 +24,4 @@ class Solution:
 
         # Return the sum of both cases
         return count_without + count_with
+        

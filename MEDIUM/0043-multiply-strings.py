@@ -1,5 +1,5 @@
 class Solution:
-
+    
     def multiply(self, a: str, b: str) -> str:
         if a == "0" or b == "0":
             return "0"
@@ -11,3 +11,4 @@ class Solution:
                 res[i + j + 1] = s % 10
                 res[i + j] += s // 10
         return "".join(map(str, res[res[0] == 0:]))
+        

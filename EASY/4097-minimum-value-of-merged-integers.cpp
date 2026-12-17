@@ -19,6 +19,6 @@ public:
             }
         }
         return min_value;
-
+        
     }
 };

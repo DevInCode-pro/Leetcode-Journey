@@ -1,5 +1,5 @@
 class Solution:
-    def recoverOrder(self, order: list[int], friends: list[int]) -> list[int]:
+    def recoverOrder(self, order: List[int], friends: List[int]) -> List[int]:
         friends_set = set(friends)
         answer = []
 
@@ -8,3 +8,4 @@ class Solution:
                 answer.append(i)
 
         return answer
+        

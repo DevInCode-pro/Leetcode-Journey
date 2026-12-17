@@ -13,15 +13,15 @@ public:
                     bit_count[b]++;
                 }
             }
-
+        
         if(i>=k)
             for(int b=0;b<max_b;b++){
                 if((nums[i-k]>>b)&1){
                     bit_count[b]--;
-
+                    
                 }
             }
-
+        
         if(i>=k-1){
             int x=0;
             for(int b=0;b<max_b;b++){
@@ -33,7 +33,8 @@ public:
             sub[x]=true;
         }
         }
-
+        
+    
         for (int b=0; b<max_b;b++){
             for (int mask=0;mask<limit;mask++){
                 if(mask & (1<<b)){
@@ -42,7 +43,7 @@ public:
                 }
             }
         }
-
+        
     }
     int ans=max_b;
     for(int y=1;y<limit;y++){

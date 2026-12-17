@@ -1,12 +1,21 @@
-"""Unit tests for repository automation, original Python solutions, and optimized solutions."""
+"""Unit tests for repository automation, untouched Python submissions, and optimized solutions."""
 
 from __future__ import annotations
 
+import bisect
+import collections
+import functools
+import heapq
 import importlib.util
+import itertools
+import math
+import operator
 import shutil
+import string
 import subprocess
 import sys
 import tempfile
+import typing
 import unittest
 from pathlib import Path
 
@@ -17,13 +26,50 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import generate_readme  # noqa: E402
 import validate_repository  # noqa: E402
 
+LEETCODE_PRELUDE = {
+    "List": typing.List,
+    "Optional": typing.Optional,
+    "Dict": typing.Dict,
+    "Set": typing.Set,
+    "Tuple": typing.Tuple,
+    "defaultdict": collections.defaultdict,
+    "deque": collections.deque,
+    "Counter": collections.Counter,
+    "cache": functools.cache,
+    "lru_cache": functools.lru_cache,
+    "reduce": functools.reduce,
+    "batched": itertools.batched,
+    "pairwise": itertools.pairwise,
+    "repeat": itertools.repeat,
+    "accumulate": itertools.accumulate,
+    "heapify": heapq.heapify,
+    "heappush": heapq.heappush,
+    "heappop": heapq.heappop,
+    "nlargest": heapq.nlargest,
+    "nsmallest": heapq.nsmallest,
+    "bisect_left": bisect.bisect_left,
+    "bisect_right": bisect.bisect_right,
+    "gcd": math.gcd,
+    "lcm": math.lcm,
+    "inf": math.inf,
+    "nan": math.nan,
+    "ceil": math.ceil,
+    "concat": operator.concat,
+    "ascii_lowercase": string.ascii_lowercase,
+    "math": math,
+    "heapq": heapq,
+    "xrange": range,
+}
 
-def load_solution_class(rel_path: str):
-    """Dynamically load the Solution class from a Python solution file."""
+
+def load_solution_class(rel_path: str, inject_prelude: bool = True):
+    """Dynamically load a Python solution file (with LeetCode prelude for untouched originals)."""
     path = ROOT / rel_path
     spec = importlib.util.spec_from_file_location(f"sol_{path.stem.replace('-', '_')}", path)
     assert spec is not None and spec.loader is not None
     mod = importlib.util.module_from_spec(spec)
+    if inject_prelude:
+        mod.__dict__.update(LEETCODE_PRELUDE)
     spec.loader.exec_module(mod)
     return mod.Solution()
 
@@ -35,8 +81,8 @@ class TestRepositoryAutomation(unittest.TestCase):
     def test_validate_repository_passes(self) -> None:
         errors: list[str] = []
         validate_repository.validate_structure(errors)
-        files = validate_repository.validate_solutions_and_metadata(errors)
-        validate_repository.validate_code_hygiene(files, errors)
+        orig_files, opt_files = validate_repository.validate_solutions_and_metadata(errors)
+        validate_repository.validate_code_hygiene(orig_files, opt_files, errors)
         validate_repository.validate_readme_links(errors)
         self.assertEqual(errors, [])
 
@@ -47,7 +93,7 @@ class TestOriginalPythonSolutions(unittest.TestCase):
             for path in sorted((ROOT / diff).glob("*.py")):
                 rel = path.relative_to(ROOT).as_posix()
                 with self.subTest(file=rel):
-                    sol = load_solution_class(rel)
+                    sol = load_solution_class(rel, inject_prelude=True)
                     self.assertTrue(hasattr(sol, "__class__"))
 
     def test_representative_easy_solutions(self) -> None:
@@ -137,7 +183,10 @@ class TestOriginalPythonSolutions(unittest.TestCase):
 class TestOptimizedSolutions(unittest.TestCase):
     def test_optimized_python_solutions(self) -> None:
         orig_1385 = load_solution_class("EASY/1385-find-the-distance-value-between-two-arrays.py")
-        opt_1385 = load_solution_class("optimized-solutions/EASY/1385-find-the-distance-value-between-two-arrays.py")
+        opt_1385 = load_solution_class(
+            "optimized-solutions/EASY/1385-find-the-distance-value-between-two-arrays.py",
+            inject_prelude=False,
+        )
         for arr1, arr2, d in [
             ([4, 5, 8], [10, 9, 1, 8], 2),
             ([1, 4, 2, 3], [-4, -3, 6, 10, 20, 30], 3),
@@ -147,7 +196,10 @@ class TestOptimizedSolutions(unittest.TestCase):
             self.assertEqual(opt_1385.findTheDistanceValue(arr1, arr2, d), orig_1385.findTheDistanceValue(arr1, arr2, d))
 
         orig_4125 = load_solution_class("EASY/4125-find-the-mirror-exception.py")
-        opt_4125 = load_solution_class("optimized-solutions/EASY/4125-find-the-mirror-exception.py")
+        opt_4125 = load_solution_class(
+            "optimized-solutions/EASY/4125-find-the-mirror-exception.py",
+            inject_prelude=False,
+        )
         for nums in ([12, 21, 34, 56, 43], [11, 22, 33], [10, 1, 100]):
             self.assertEqual(opt_4125.findMirrorException(nums), orig_4125.findMirrorException(nums))
 

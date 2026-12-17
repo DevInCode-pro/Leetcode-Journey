@@ -1,5 +1,5 @@
 class Solution:
-    def maxProduct(self, nums: list[int]) -> int:
+    def maxProduct(self, nums: List[int]) -> int:
         a = b = 0
         for x in map(abs, nums):
             if x > a:
@@ -7,3 +7,4 @@ class Solution:
             elif x > b:
                 b = x
         return a * b * 10**5
+        

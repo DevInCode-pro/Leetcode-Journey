@@ -1,5 +1,5 @@
 class Solution:
-    def longestSubarray(self, nums: list[int]) -> int:
+    def longestSubarray(self, nums: List[int]) -> int:
         n = len(nums)
         left, right = [1] * n, [1] * n  # the non-decreasing run that ends at i, that starts at i
         for i in range(1, n):
@@ -15,3 +15,4 @@ class Solution:
                 ans = max(ans, left[i - 1] + 1 + right[i + 1])
 
         return ans
+        

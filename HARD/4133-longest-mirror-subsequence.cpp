@@ -8,7 +8,7 @@ public:
             for(int k=25; k>=1; k--){
                 dp[k] |= x>=0 ? dp[k-1] << x: dp[k-1] >> -x;
             }
-
+            
         };
         for(int split=1; split<n;split++){
             update(L,nums[split-1]);
@@ -19,10 +19,11 @@ public:
                 for(int k=1; k<=25;k++){
                     if((L[k]&R[k]).any()) ans=max(ans,2*k+odd);
                 }
-
+                
+                   
             }
         }
         return ans;
-
+        
     }
 };

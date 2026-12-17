@@ -1,10 +1,8 @@
 from bisect import bisect_right
-
-
 class Solution:
     def maxRevenue(self, positions: list[int], revenue: list[int], gap: int, boost: int) -> int:
-
-        n = len(positions)
+        
+        n = len(positions) 
         dp0 = [0]*n
         dp1 = [0]*n
         dp_dig=[0]*n
@@ -22,3 +20,6 @@ class Solution:
             dp_dig[i]=max(dp_dig[i-1]if i>0 else 0,digital)
             dp1[i]=max(skip1,normal1)
         return max(dp0[-1],dp1[-1],dp_dig[-1])
+            
+            
+        

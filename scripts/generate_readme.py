@@ -114,8 +114,8 @@ def render_stats_section(records: list[dict]) -> str:
         f"| Easy | {diff_counts['EASY']} | {diff_counts['EASY'] / total * 100:.1f}% |",
         f"| Medium | {diff_counts['MEDIUM']} | {diff_counts['MEDIUM'] / total * 100:.1f}% |",
         f"| Hard | {diff_counts['HARD']} | {diff_counts['HARD'] / total * 100:.1f}% |",
-        f"| C++17 Solutions | {lang_counts['C++']} | {lang_counts['C++'] / total * 100:.1f}% |",
-        f"| Python 3 Solutions | {lang_counts['Python']} | {lang_counts['Python'] / total * 100:.1f}% |",
+        f"| C++ Solutions | {lang_counts['C++']} | {lang_counts['C++'] / total * 100:.1f}% |",
+        f"| Python Solutions | {lang_counts['Python']} | {lang_counts['Python'] / total * 100:.1f}% |",
         f"| Separate Optimized Alternatives | {opt_count} | — |",
     ]
     return "\n".join(lines)

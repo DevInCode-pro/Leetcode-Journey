@@ -7,3 +7,9 @@ class Solution:
                 for i in range(n)
             ]
         return nums
+
+
+
+
+
+

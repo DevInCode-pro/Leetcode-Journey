@@ -13,3 +13,7 @@ class Solution:
         if start != -1:
             res.append([s1[start:],s2[start:]])
         return res
+                    
+                    
+                
+        

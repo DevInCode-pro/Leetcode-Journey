@@ -4,10 +4,12 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-THARUN__DEV__666-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/THARUN_DEV_666/)
 
-A structured, automated archive of accepted **LeetCode** solutions in **C++17** and **Python 3**, maintained with strict code hygiene, verified complexity metadata, separate asymptotic optimization studies, and continuous integration checks.
+A structured archive of my exact accepted **LeetCode** submissions in **C++** and **Python**, paired with separate asymptotic optimization implementations, verified complexity metadata, automated repository validation, and continuous integration checks.
 
 - **GitHub Repository:** [DevInCode-pro/Leetcode-Journey](https://github.com/DevInCode-pro/Leetcode-Journey)
 - **LeetCode Profile:** [THARUN_DEV_666](https://leetcode.com/u/THARUN_DEV_666/)
+
+> **Exact Submission Policy:** Every file under `EASY/`, `MEDIUM/`, and `HARD/` is preserved **100% byte-for-byte identical** to the accepted submission on LeetCode. Separate improved algorithms live exclusively under [`optimized-solutions/`](./optimized-solutions).
 
 ---
 
@@ -20,8 +22,8 @@ A structured, automated archive of accepted **LeetCode** solutions in **C++17** 
 | Easy | 79 | 47.6% |
 | Medium | 70 | 42.2% |
 | Hard | 17 | 10.2% |
-| C++17 Solutions | 73 | 44.0% |
-| Python 3 Solutions | 93 | 56.0% |
+| C++ Solutions | 73 | 44.0% |
+| Python Solutions | 93 | 56.0% |
 | Separate Optimized Alternatives | 13 | — |
 <!-- END:STATS -->
 
@@ -56,9 +58,7 @@ This repository tracks verified accepted submissions synchronized from [THARUN_D
 
 - **2026-12-15:** Initial repository archive published with 162 accepted solutions (79 Easy, 66 Medium, 17 Hard).
 - **2026-12-16:** Added 2 Medium solutions (`2044`, `3738`) — 164 solutions total.
-- **2026-12-17:** Added 2 Medium solutions (`1689`, `3872`) — 166 solutions total — followed by a full engineering audit, C++17 & PEP 8 standardization, automated indexing, and CI integration.
-
-All original accepted implementations remain preserved under `EASY/`, `MEDIUM/`, and `HARD/`. Where a more optimal algorithm exists, it is developed separately under [`optimized-solutions/`](./optimized-solutions) and analyzed in [docs/optimizations.md](./docs/optimizations.md).
+- **2026-12-17:** Added 2 Medium solutions (`1689`, `3872`) — 166 solutions total — along with automated indexing, complexity metadata, separate [`optimized-solutions/`](./optimized-solutions), unit tests, and GitHub Actions CI while preserving all 166 original files byte-for-byte.
 
 ---
 
@@ -66,21 +66,21 @@ All original accepted implementations remain preserved under `EASY/`, `MEDIUM/`,
 
 ```text
 Leetcode-Journey/
-├── EASY/                         # Original accepted Easy submissions (NNNN-slug.{cpp,py})
-├── MEDIUM/                       # Original accepted Medium submissions (NNNN-slug.{cpp,py})
-├── HARD/                         # Original accepted Hard submissions (NNNN-slug.{cpp,py})
-├── optimized-solutions/          # Separate asymptotically improved alternatives (verified locally)
+├── EASY/                         # Exact accepted Easy submissions (byte-for-byte untouched)
+├── MEDIUM/                       # Exact accepted Medium submissions (byte-for-byte untouched)
+├── HARD/                         # Exact accepted Hard submissions (byte-for-byte untouched)
+├── optimized-solutions/          # Separate asymptotically improved alternatives (verified locally/CI)
 ├── metadata/
 │   └── solutions.json            # Canonical per-problem metadata (topics, algorithm, Big-O)
 ├── docs/
 │   ├── optimizations.md          # Side-by-side original vs. optimized complexity analysis
-│   └── modifications.md          # Disclosed formatting, C++17, and portability fixes
+│   └── modifications.md          # Byte-for-byte preservation record & audit observations
 ├── scripts/
 │   ├── generate_readme.py        # Idempotent README stats, topics, and index generator
-│   └── validate_repository.py    # Structural, metadata, formatting, and C++17 validator
+│   └── validate_repository.py    # Structural, metadata, syntax, and C++ validator
 ├── tests/
-│   ├── cpp_preamble.hpp          # LeetCode type definitions for standalone C++17 checks
-│   └── test_repository.py        # Unit tests for solutions, optimizations, and tooling
+│   ├── cpp_preamble.hpp          # LeetCode type definitions for standalone C++ checks
+│   └── test_repository.py        # Unit tests for originals, optimizations, and tooling
 ├── .github/
 │   ├── workflows/quality-checks.yml
 │   ├── ISSUE_TEMPLATE/
@@ -160,7 +160,7 @@ Verified LeetCode topic tags represented across the 166 solutions (55 distinct t
 
 ## Solution Index
 
-Each table below is generated directly from [`metadata/solutions.json`](./metadata/solutions.json) and reflects the **actual algorithm and complexity** of the preserved accepted file. Problems marked with `(opt)` also have an improved implementation in [`optimized-solutions/`](./optimized-solutions).
+Each table below is generated directly from [`metadata/solutions.json`](./metadata/solutions.json) and reflects the **actual algorithm and complexity** of each preserved accepted file. Problems marked with `(opt)` also have a separate optimized implementation under [`optimized-solutions/`](./optimized-solutions).
 
 <!-- BEGIN:INDEX -->
 ### EASY (79)
@@ -364,13 +364,13 @@ Each table below is generated directly from [`metadata/solutions.json`](./metada
 
 ## Learning Philosophy
 
-Every accepted submission in this repository is kept as an honest checkpoint of how the problem was solved at the time—whether via a straightforward brute-force scan or a specialized bitmask/Fenwick-tree technique. Separating original submissions from [`optimized-solutions/`](./optimized-solutions) makes algorithmic progression transparent without erasing early work.
+Every submission under `EASY/`, `MEDIUM/`, and `HARD/` is preserved verbatim as an honest checkpoint of how the problem was solved on LeetCode. Keeping improved implementations separately in [`optimized-solutions/`](./optimized-solutions) preserves full authenticity while showcasing algorithmic refinement.
 
 ---
 
 ## Contribution and Maintenance
 
-1. Add new accepted solutions under `EASY/`, `MEDIUM/`, or `HARD/` using `<4-digit-id>-<slug>.<cpp|py>`.
+1. Add exact accepted submissions under `EASY/`, `MEDIUM/`, or `HARD/` using `<4-digit-id>-<slug>.<cpp|py>`.
 2. Register the solution in [`metadata/solutions.json`](./metadata/solutions.json).
 3. Run the automated maintenance suite before committing:
    ```bash
@@ -379,6 +379,6 @@ Every accepted submission in this repository is kept as an honest checkpoint of 
    python -m unittest discover -s tests -v
    ```
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md) for formatting standards, commit conventions, and pull request requirements.
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for conventions and pull request guidelines.
 
 > **Copyright Notice:** The [MIT License](./LICENSE) covers only the original solution code, tooling, and documentation in this repository. LeetCode problem statements are not reproduced and remain the property of LeetCode.

@@ -1,6 +1,6 @@
 # Algorithmic Optimizations Guide
 
-> **Policy Notice:** Every file under `EASY/`, `MEDIUM/`, and `HARD/` preserves the original accepted LeetCode submission algorithm. All optimized alternatives below live separately in [`optimized-solutions/`](../optimized-solutions) and are verified by local unit tests in [`tests/test_repository.py`](../tests/test_repository.py). **They have not been separately submitted to LeetCode unless explicitly stated.**
+> **Policy Notice:** Every file under `EASY/`, `MEDIUM/`, and `HARD/` is preserved **100% byte-for-byte identical** to the original accepted LeetCode submission. All optimized alternatives below live separately in [`optimized-solutions/`](../optimized-solutions) and are verified by local and CI unit tests in [`tests/test_repository.py`](../tests/test_repository.py). **They have not been separately submitted to LeetCode unless explicitly stated.**
 
 ## Summary Comparison
 
@@ -19,19 +19,3 @@
 | 260. Single Number III | [0260-single-number-iii.cpp](../MEDIUM/0260-single-number-iii.cpp) | $O(n)$ / $O(n)$ | Uses linear auxiliary hash map memory | [0260-single-number-iii.cpp](../optimized-solutions/MEDIUM/0260-single-number-iii.cpp) | $O(n)$ / $O(1)$ |
 | 1561. Maximum Number of Coins You Can Get | [1561-maximum-number-of-coins-you-can-get.cpp](../MEDIUM/1561-maximum-number-of-coins-you-can-get.cpp) | $O(n \log n)$ / $O(n)$ | Allocates an extra `deque` copy after sorting | [1561-maximum-number-of-coins-you-can-get.cpp](../optimized-solutions/MEDIUM/1561-maximum-number-of-coins-you-can-get.cpp) | $O(n \log n)$ / $O(1)$ |
 | 458. Poor Pigs | [0458-poor-pigs.cpp](../HARD/0458-poor-pigs.cpp) | $O(1)$ / $O(1)$ | Floating-point `log`/`ceil` precision sensitivity | [0458-poor-pigs.cpp](../optimized-solutions/HARD/0458-poor-pigs.cpp) | $O(\log B)$ / $O(1)$ |
-
-## Detailed Notes
-
-- **Two Sum (`0001`):** A single-pass hash map trades $O(n)$ space to drop time complexity from $O(n^2)$ to $O(n)$ and performs subtraction in `int64_t` (`long long`) to avoid signed overflow.
-- **Search Insert Position (`0035`):** Binary search achieves the problem's $O(\log n)$ target instead of scanning linearly.
-- **Jewels and Stones (`0771`):** Precomputing a 128-entry ASCII boolean table reduces $O(|J| \cdot |S|)$ scans to $O(|J| + |S|)$ with $O(1)$ fixed space.
-- **Squares of a Sorted Array (`0977`):** Two pointers from both ends place the largest squared magnitude at the back in $O(n)$ time without sorting.
-- **Unique Number of Occurrences (`1207`):** Hash map + hash set drops time from $O(n \log n)$ to $O(n)$ and keeps `arr` `const`.
-- **Find the Distance Value (`1385`):** Sorting `arr2` once and running `bisect_left` checks `[a - d, a + d]` in $O(\log m)$ per element.
-- **Number of Good Pairs (`1512`):** Counting prior occurrences in a single pass computes $\binom{c}{2}$ incrementally in $O(n)$ time.
-- **Sort the People (`2418`):** Sorting indices instead of building a height-to-name `unordered_map` eliminates hashing, preserves inputs, and does not overwrite entries on duplicate heights.
-- **Minimum Deletions to Make Array Sharp (`4083`):** Counting consecutive equal elements directly removes $O(n^2)$ `vector::erase` shifts and preserves the input vector.
-- **Find the Mirror Exception (`4125`):** Prebuilding `set(nums)` changes membership queries from $O(n)$ to $O(1)$ average.
-- **Single Number III (`0260`):** Bitwise XOR partitioning meets the $O(1)$ auxiliary space requirement; `unsigned int` avoids undefined negation on `INT_MIN`.
-- **Maximum Number of Coins You Can Get (`1561`):** Striding directly over the sorted array from index `n / 3` by `2` avoids allocating a `std::deque`.
-- **Poor Pigs (`0458`):** Exact integer multiplication avoids IEEE-754 logarithm rounding edge cases on exact powers like $4^p$.

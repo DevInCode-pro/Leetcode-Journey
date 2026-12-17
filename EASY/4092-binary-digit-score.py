@@ -10,3 +10,4 @@ class Solution:
         else:
             result = s2//s1
         return result
+        

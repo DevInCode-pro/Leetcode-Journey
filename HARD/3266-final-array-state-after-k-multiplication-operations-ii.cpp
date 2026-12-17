@@ -18,6 +18,7 @@ public:
                 if(e&1)r=r*b%MOD;
             return r;
 
+            
             };
             long long p0=power(multiplier,k/n),p1=p0*multiplier % MOD;
             int rem = k % n;
@@ -27,6 +28,6 @@ public:
             nums[i] = (v % MOD) * (rem-- > 0 ? p1 : p0) % MOD;
         }
         return nums;
-
+        
     }
 };

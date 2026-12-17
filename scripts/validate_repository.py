@@ -18,11 +18,11 @@ REQUIRED_DIRS = (
     "EASY",
     "MEDIUM",
     "HARD",
+    "optimized-solutions",
     "metadata",
     "scripts",
     "tests",
     "docs",
-    "optimized-solutions",
     ".github/workflows",
 )
 REQUIRED_FILES = (
@@ -77,8 +77,9 @@ def validate_structure(errors: list[str]) -> None:
             errors.append(f"Unexpected root file: {entry.name}")
 
 
-def validate_solutions_and_metadata(errors: list[str]) -> list[Path]:
-    solution_files: list[Path] = []
+def validate_solutions_and_metadata(errors: list[str]) -> tuple[list[Path], list[Path]]:
+    original_files: list[Path] = []
+    optimized_files: list[Path] = []
     seen_ids: dict[int, str] = {}
     meta_raw = json.loads(METADATA_PATH.read_text(encoding="utf-8"))
     solutions_meta = meta_raw.get("solutions", [])
@@ -107,7 +108,7 @@ def validate_solutions_and_metadata(errors: list[str]) -> list[Path]:
             if pid in seen_ids:
                 errors.append(f"Duplicate problem ID {pid}: '{seen_ids[pid]}' and '{rel}'.")
             seen_ids[pid] = rel
-            solution_files.append(p)
+            original_files.append(p)
 
             meta = meta_by_path.get(rel)
             if not meta:
@@ -122,11 +123,10 @@ def validate_solutions_and_metadata(errors: list[str]) -> list[Path]:
                 if opt and not (ROOT / opt).is_file():
                     errors.append(f"Missing optimized solution '{opt}' referenced by '{rel}'.")
 
-    extra = set(meta_by_path.keys()) - {p.relative_to(ROOT).as_posix() for p in solution_files}
+    extra = set(meta_by_path.keys()) - {p.relative_to(ROOT).as_posix() for p in original_files}
     for rel in sorted(extra):
         errors.append(f"Orphan metadata entry with missing file: '{rel}'.")
 
-    # Validate optimized-solutions naming matches primary solutions
     opt_root = ROOT / "optimized-solutions"
     if opt_root.is_dir():
         for p in sorted(opt_root.rglob("*")):
@@ -138,16 +138,37 @@ def validate_solutions_and_metadata(errors: list[str]) -> list[Path]:
                     errors.append(
                         f"Optimized solution 'optimized-solutions/{rel_from_opt}' has no matching primary solution."
                     )
-                solution_files.append(p)
+                optimized_files.append(p)
 
-    return solution_files
+    return original_files, optimized_files
 
 
-def validate_code_hygiene(files: list[Path], errors: list[str]) -> None:
-    extra_code = sorted(
-        list((ROOT / "scripts").glob("*.py")) + list((ROOT / "tests").glob("*.py"))
+def validate_code_hygiene(
+    original_files: list[Path],
+    optimized_files: list[Path],
+    errors: list[str],
+) -> None:
+    # Original LeetCode submissions remain 100% byte-for-byte untouched; verify UTF-8 & syntax.
+    for p in original_files:
+        rel = p.relative_to(ROOT).as_posix()
+        try:
+            text = p.read_bytes().decode("utf-8")
+        except UnicodeDecodeError as exc:
+            errors.append(f"Invalid UTF-8 in '{rel}': {exc}")
+            continue
+        if p.suffix == ".py":
+            try:
+                ast.parse(text, filename=rel)
+            except SyntaxError as exc:
+                errors.append(f"Python syntax error in '{rel}': {exc}")
+
+    # Authored code (optimized-solutions, scripts, tests) enforces strict formatting hygiene.
+    authored_code = (
+        optimized_files
+        + sorted((ROOT / "scripts").glob("*.py"))
+        + sorted((ROOT / "tests").glob("*.py"))
     )
-    for p in files + extra_code:
+    for p in authored_code:
         rel = p.relative_to(ROOT).as_posix()
         raw = p.read_bytes()
         if b"\r\n" in raw:
@@ -179,19 +200,33 @@ def validate_readme_links(errors: list[str]) -> None:
             errors.append(f"Broken internal README link: '{target}'")
 
 
-def validate_cpp_compile(files: list[Path], errors: list[str]) -> int:
+def validate_cpp_compile(
+    original_files: list[Path],
+    optimized_files: list[Path],
+    errors: list[str],
+) -> int:
     gpp = shutil.which("g++")
     if not gpp:
         errors.append("g++ compiler not found in PATH for --cpp validation.")
         return 0
     preamble_src = ROOT / "tests" / "cpp_preamble.hpp"
-    cpp_files = [p for p in files if p.suffix == ".cpp" and p.parts[-2] in DIFFICULTIES]
+    orig_cpp = [p for p in original_files if p.suffix == ".cpp"]
+    opt_cpp = [p for p in optimized_files if p.suffix == ".cpp"]
+
     with tempfile.TemporaryDirectory() as td:
         td_path = Path(td)
         preamble_copy = td_path / "cpp_preamble.hpp"
         preamble_copy.write_text(preamble_src.read_text(encoding="utf-8"), encoding="utf-8")
         pch_res = subprocess.run(
-            [gpp, "-std=c++17", "-Wall", "-Wextra", "-Werror", "-x", "c++-header", str(preamble_copy), "-o", str(td_path / "cpp_preamble.hpp.gch")],
+            [
+                gpp,
+                "-std=c++20",
+                "-x",
+                "c++-header",
+                str(preamble_copy),
+                "-o",
+                str(td_path / "cpp_preamble.hpp.gch"),
+            ],
             capture_output=True,
             text=True,
             timeout=30,
@@ -201,24 +236,34 @@ def validate_cpp_compile(files: list[Path], errors: list[str]) -> int:
             return 0
 
         tmp = td_path / "check.cpp"
-        for p in cpp_files:
+        for p in orig_cpp:
             rel = p.relative_to(ROOT).as_posix()
-            if p.relative_to(ROOT).parts[0] == "optimized-solutions":
-                tmp.write_text(p.read_text(encoding="utf-8"), encoding="utf-8")
-            else:
-                tmp.write_text(
-                    f'#include "cpp_preamble.hpp"\n#line 1 "{rel}"\n' + p.read_text(encoding="utf-8"),
-                    encoding="utf-8",
-                )
+            tmp.write_text(
+                f'#include "cpp_preamble.hpp"\n#line 1 "{rel}"\n' + p.read_text(encoding="utf-8"),
+                encoding="utf-8",
+            )
             res = subprocess.run(
-                [gpp, "-std=c++17", "-fsyntax-only", "-Wall", "-Wextra", "-Werror", "-I", str(td_path), str(tmp)],
+                [gpp, "-std=c++20", "-fsyntax-only", "-I", str(td_path), str(tmp)],
                 capture_output=True,
                 text=True,
                 timeout=20,
             )
             if res.returncode != 0:
-                errors.append(f"C++17 check failed for '{rel}': {res.stderr.strip()}")
-    return len(cpp_files)
+                errors.append(f"C++20 check failed for '{rel}': {res.stderr.strip()}")
+
+        for p in opt_cpp:
+            rel = p.relative_to(ROOT).as_posix()
+            tmp.write_text(p.read_text(encoding="utf-8"), encoding="utf-8")
+            res = subprocess.run(
+                [gpp, "-std=c++17", "-fsyntax-only", "-Wall", "-Wextra", "-Werror", str(tmp)],
+                capture_output=True,
+                text=True,
+                timeout=20,
+            )
+            if res.returncode != 0:
+                errors.append(f"C++17 strict check failed for '{rel}': {res.stderr.strip()}")
+
+    return len(orig_cpp) + len(opt_cpp)
 
 
 def main() -> int:
@@ -226,14 +271,14 @@ def main() -> int:
     parser.add_argument(
         "--cpp",
         action="store_true",
-        help="Also syntax-compile all C++ solutions with g++ -std=c++17 -Wall -Wextra -Werror.",
+        help="Also syntax-compile all C++ solutions with g++.",
     )
     args = parser.parse_args()
 
     errors: list[str] = []
     validate_structure(errors)
-    files = validate_solutions_and_metadata(errors)
-    validate_code_hygiene(files, errors)
+    original_files, optimized_files = validate_solutions_and_metadata(errors)
+    validate_code_hygiene(original_files, optimized_files, errors)
     validate_readme_links(errors)
 
     if generate(check_only=True) != 0:
@@ -241,7 +286,7 @@ def main() -> int:
 
     cpp_checked = 0
     if args.cpp:
-        cpp_checked = validate_cpp_compile(files, errors)
+        cpp_checked = validate_cpp_compile(original_files, optimized_files, errors)
 
     if errors:
         print(f"VALIDATION FAILED ({len(errors)} issue(s)):", file=sys.stderr)
@@ -249,9 +294,10 @@ def main() -> int:
             print(f"  - {err}", file=sys.stderr)
         return 1
 
+    total = len(original_files) + len(optimized_files)
     print(
-        f"VALIDATION PASSED: {len(files)} solution files verified"
-        + (f", {cpp_checked} C++17 files compiled cleanly." if args.cpp else ".")
+        f"VALIDATION PASSED: {total} solution files verified"
+        + (f", {cpp_checked} C++ files compiled cleanly." if args.cpp else ".")
     )
     return 0
 
