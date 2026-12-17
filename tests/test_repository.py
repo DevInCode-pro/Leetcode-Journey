@@ -27,11 +27,11 @@ import generate_readme  # noqa: E402
 import validate_repository  # noqa: E402
 
 LEETCODE_PRELUDE = {
-    "List": getattr(typing, "List"),
+    "List": list,
     "Optional": typing.Optional,
-    "Dict": getattr(typing, "Dict"),
-    "Set": getattr(typing, "Set"),
-    "Tuple": getattr(typing, "Tuple"),
+    "Dict": dict,
+    "Set": set,
+    "Tuple": tuple,
     "defaultdict": collections.defaultdict,
     "deque": collections.deque,
     "Counter": collections.Counter,
