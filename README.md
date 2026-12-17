@@ -7,9 +7,9 @@ My accepted LeetCode solutions for **THARUN_DEV_666**, classified by difficulty 
 | Difficulty | Solved |
 | --- | ---: |
 | EASY | 79 |
-| MEDIUM | 68 |
+| MEDIUM | 70 |
 | HARD | 17 |
-| **Total** | **164** |
+| **Total** | **166** |
 
 ## EASY (79)
 
@@ -95,7 +95,7 @@ My accepted LeetCode solutions for **THARUN_DEV_666**, classified by difficulty 
 | 4134 | K-Step Array Simulation | [4134-k-step-array-simulation.py](./EASY/4134-k-step-array-simulation.py) | Python3 |
 | 4139 | Longest Subsequence With Prime Differences I | [4139-longest-subsequence-with-prime-differences-i.cpp](./EASY/4139-longest-subsequence-with-prime-differences-i.cpp) | C++ |
 
-## MEDIUM (68)
+## MEDIUM (70)
 
 | # | Problem | Solution | Language |
 | ---: | --- | --- | --- |
@@ -125,6 +125,7 @@ My accepted LeetCode solutions for **THARUN_DEV_666**, classified by difficulty 
 | 1202 | Smallest String With Swaps | [1202-smallest-string-with-swaps.py](./MEDIUM/1202-smallest-string-with-swaps.py) | Python3 |
 | 1492 | The kth Factor of n | [1492-the-kth-factor-of-n.py](./MEDIUM/1492-the-kth-factor-of-n.py) | Python3 |
 | 1561 | Maximum Number of Coins You Can Get | [1561-maximum-number-of-coins-you-can-get.cpp](./MEDIUM/1561-maximum-number-of-coins-you-can-get.cpp) | C++ |
+| 1689 | Partitioning Into Minimum Number Of Deci-Binary Numbers | [1689-partitioning-into-minimum-number-of-deci-binary-numbers.py](./MEDIUM/1689-partitioning-into-minimum-number-of-deci-binary-numbers.py) | Python3 |
 | 1769 | Minimum Number of Operations to Move All Balls to Each Box | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box.py](./MEDIUM/1769-minimum-number-of-operations-to-move-all-balls-to-each-box.py) | Python3 |
 | 1828 | Queries on Number of Points Inside a Circle | [1828-queries-on-number-of-points-inside-a-circle.cpp](./MEDIUM/1828-queries-on-number-of-points-inside-a-circle.cpp) | C++ |
 | 1992 | Find All Groups of Farmland | [1992-find-all-groups-of-farmland.py](./MEDIUM/1992-find-all-groups-of-farmland.py) | Python3 |
@@ -144,6 +145,7 @@ My accepted LeetCode solutions for **THARUN_DEV_666**, classified by difficulty 
 | 3732 | Maximum Product of Three Elements After One Replacement | [3732-maximum-product-of-three-elements-after-one-replacement.py](./MEDIUM/3732-maximum-product-of-three-elements-after-one-replacement.py) | Python3 |
 | 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py](./MEDIUM/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) | Python3 |
 | 3760 | Maximum Substrings With Distinct Start | [3760-maximum-substrings-with-distinct-start.py](./MEDIUM/3760-maximum-substrings-with-distinct-start.py) | Python3 |
+| 3872 | Longest Arithmetic Sequence After Changing At Most One Element | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py](./MEDIUM/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) | Python3 |
 | 3946 | Maximum Number of Items From Sale I | [3946-maximum-number-of-items-from-sale-i.py](./MEDIUM/3946-maximum-number-of-items-from-sale-i.py) | Python3 |
 | 3947 | Maximum Number of Items From Sale II | [3947-maximum-number-of-items-from-sale-ii.py](./MEDIUM/3947-maximum-number-of-items-from-sale-ii.py) | Python3 |
 | 3983 | Subsequence After One Replacement | [3983-subsequence-after-one-replacement.py](./MEDIUM/3983-subsequence-after-one-replacement.py) | Python3 |
