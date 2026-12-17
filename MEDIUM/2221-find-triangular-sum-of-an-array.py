@@ -1,4 +1,6 @@
 from math import comb
+
+
 class Solution:
     def triangularSum(self, nums: list[int]) -> int:
         n = len(nums)

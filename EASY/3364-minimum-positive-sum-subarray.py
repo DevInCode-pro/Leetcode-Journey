@@ -1,8 +1,5 @@
-from typing import List
-
-
 class Solution:
-    def minimumSumSubarray(self, nums: List[int], l: int, r: int) -> int:
+    def minimumSumSubarray(self, nums: list[int], l: int, r: int) -> int:
         n = len(nums)
         ans = float('inf')
         for i in range(n):

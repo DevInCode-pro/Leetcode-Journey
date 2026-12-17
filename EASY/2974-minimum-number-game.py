@@ -1,9 +1,8 @@
 from functools import reduce
 from operator import concat
-from typing import List
 
 
 class Solution:
-    def numberGame(self, nums: List[int]) -> List[int]:
+    def numberGame(self, nums: list[int]) -> list[int]:
         it = iter(sorted(nums))
         return reduce(concat, [(b, a) for a, b in zip(it, it)])

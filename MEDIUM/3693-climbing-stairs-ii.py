@@ -1,10 +1,9 @@
 from functools import cache
 from math import inf
-from typing import List
 
 
 class Solution:
-    def climbStairs(self, n: int, costs: List[int]) -> int:
+    def climbStairs(self, n: int, costs: list[int]) -> int:
         costs = [0] + costs  # step 0 is free, step i costs costs[i]
 
         @cache

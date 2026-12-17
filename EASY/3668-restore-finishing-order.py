@@ -1,8 +1,5 @@
-from typing import List
-
-
 class Solution:
-    def recoverOrder(self, order: List[int], friends: List[int]) -> List[int]:
+    def recoverOrder(self, order: list[int], friends: list[int]) -> list[int]:
         friends_set = set(friends)
         answer = []
 

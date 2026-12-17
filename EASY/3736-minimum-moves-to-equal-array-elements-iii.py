@@ -1,5 +1,3 @@
-from typing import List
-
 class Solution:
-    def minMoves(self, nums: List[int]) -> int:
+    def minMoves(self, nums: list[int]) -> int:
         return len(nums) * max(nums) - sum(nums)

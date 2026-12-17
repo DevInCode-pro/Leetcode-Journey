@@ -1,5 +1,6 @@
 from functools import reduce
 
+
 class Solution:
     def permuteUnique(self, nums):
         return reduce(

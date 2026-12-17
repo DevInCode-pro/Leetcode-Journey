@@ -1,10 +1,9 @@
 from itertools import pairwise
 from math import nan
-from typing import List
 
 
 class Solution:
-    def longestArithmetic(self, nums: List[int]) -> int:
+    def longestArithmetic(self, nums: list[int]) -> int:
         d = [nan, *(b - a for a, b in pairwise(nums)), nan]  # sentinels
         m = len(d)
 

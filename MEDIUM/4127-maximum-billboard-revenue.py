@@ -1,4 +1,6 @@
 from bisect import bisect_right
+
+
 class Solution:
     def maxRevenue(self, positions: list[int], revenue: list[int], gap: int, boost: int) -> int:
 

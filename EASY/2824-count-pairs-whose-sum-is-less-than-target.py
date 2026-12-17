@@ -1,8 +1,5 @@
-from typing import List
-
-
 class Solution:
-    def countPairs(self, nums: List[int], target: int) -> int:
+    def countPairs(self, nums: list[int], target: int) -> int:
         nums.sort()
         count=0
         left=0

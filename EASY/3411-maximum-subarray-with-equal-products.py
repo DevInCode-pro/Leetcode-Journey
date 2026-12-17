@@ -1,8 +1,8 @@
 from math import gcd
-from typing import List
+
 
 class Solution:
-    def maxLength(self, nums: List[int]) -> int:
+    def maxLength(self, nums: list[int]) -> int:
         best, left, product = 2, 0, 1
         for right, x in enumerate(nums):
             while gcd(product, x) > 1:

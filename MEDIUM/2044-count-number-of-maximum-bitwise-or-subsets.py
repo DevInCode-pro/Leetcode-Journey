@@ -1,6 +1,3 @@
-from typing import List
-
-
 class Solution:
     def countMaxOrSubsets(self, nums: list[int]) -> int:
         max_or_value = 0
@@ -9,7 +6,7 @@ class Solution:
         return self._count_subsets(nums, 0, 0, max_or_value)
 
     def _count_subsets(
-        self, nums: List[int], index: int, current_or: int, target_or: int
+        self, nums: list[int], index: int, current_or: int, target_or: int
     ) -> int:
         # Base case: reached the end of the array
         if index == len(nums):
