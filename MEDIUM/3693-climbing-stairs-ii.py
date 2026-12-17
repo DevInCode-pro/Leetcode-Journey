@@ -1,3 +1,8 @@
+from functools import cache
+from math import inf
+from typing import List
+
+
 class Solution:
     def climbStairs(self, n: int, costs: List[int]) -> int:
         costs = [0] + costs  # step 0 is free, step i costs costs[i]
@@ -11,4 +16,3 @@ class Solution:
             return costs[i] + min(climb(i + 1) + 1, climb(i + 2) + 4, climb(i + 3) + 9)
 
         return climb()
-        

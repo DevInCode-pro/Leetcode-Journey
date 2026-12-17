@@ -32,5 +32,3 @@ class Solution:
                 sum_iv=query(bit2,r)-query(bit2,l-1)
                 ans.append(sum_iv-l*sum_v)
         return ans
-            
-        

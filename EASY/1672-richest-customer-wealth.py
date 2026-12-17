@@ -4,4 +4,3 @@ class Solution:
         for i in accounts:
             rich = max(rich,sum(i))
         return rich
-        

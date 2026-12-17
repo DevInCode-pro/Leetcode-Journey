@@ -12,11 +12,3 @@ class Solution:
         for i in range(min(k,len(gains))):
             og_nums=og_nums+gains[i]
         return og_nums
-                
-                
-        
-        
-        
-        
-        
-        

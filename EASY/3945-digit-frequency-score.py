@@ -5,6 +5,5 @@ class Solution:
             digit = n%10
             score = score + digit
             n=n//10
-        
+
         return score
-        

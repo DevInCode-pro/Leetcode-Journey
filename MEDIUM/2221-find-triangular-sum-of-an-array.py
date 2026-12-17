@@ -6,4 +6,3 @@ class Solution:
         for i in range(n):
             result = (result + comb(n - 1, i) * nums[i]) % 10
         return result
-        

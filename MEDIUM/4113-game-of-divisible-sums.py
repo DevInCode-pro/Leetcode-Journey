@@ -14,4 +14,3 @@ class Solution:
             dp2=dp1
             dp1=best
         return dp1
-        

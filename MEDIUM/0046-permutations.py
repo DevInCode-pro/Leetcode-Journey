@@ -2,7 +2,7 @@ class Solution:
     def permute(self, nums: list[int]) -> list[list[int]]:
         if len(nums) == 1:
             return [nums[:]]
-        
+
         res = []
 
         for _ in range(len(nums)):
@@ -11,9 +11,8 @@ class Solution:
 
             for p in perms:
                 p.append(n)
-            
+
             res.extend(perms)
             nums.append(n)
-        
+
         return res
-        

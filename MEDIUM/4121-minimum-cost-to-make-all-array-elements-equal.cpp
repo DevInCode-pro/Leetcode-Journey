@@ -32,10 +32,8 @@ public:
             }
             i=r;
         }
-        
-        
+
         return ans;
-        
-        
+
     }
 };

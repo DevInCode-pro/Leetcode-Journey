@@ -1,3 +1,6 @@
+from typing import List
+
+
 class Solution:
     def longestSubarray(self, nums: List[int]) -> int:
         n = len(nums)
@@ -15,4 +18,3 @@ class Solution:
                 ans = max(ans, left[i - 1] + 1 + right[i + 1])
 
         return ans
-        

@@ -1,6 +1,6 @@
 class Solution:
     def generateParenthesis(self, n: int) -> list[str]:
-      
+
         ans = []
 
         def backtrack(s: str, open: int, close: int):
@@ -17,4 +17,3 @@ class Solution:
         backtrack("", 0, 0)
 
         return ans
-        

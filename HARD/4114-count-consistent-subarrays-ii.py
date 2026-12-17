@@ -11,10 +11,10 @@ class Solution:
             curr_states=[[num,i]]
             for prev_and, start_idx in previous:
                 new_and=prev_and&num
-                
+
                 if curr_states[-1][0]==new_and:
                     curr_states[-1][1]=start_idx
-                    
+
                 else:
                     curr_states.append([new_and,start_idx])
 

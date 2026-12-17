@@ -1,3 +1,6 @@
+from collections import defaultdict
+
+
 class Solution:
     def smallestStringWithSwaps(self, s: str, pairs: list[list[int]]) -> str:
         n = len(s)
@@ -36,4 +39,3 @@ class Solution:
                     char_count[c] -= 1
 
         return "".join(res)
-        

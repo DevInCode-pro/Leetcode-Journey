@@ -13,16 +13,3 @@ class Solution:
                 p[a]=b
                 ans+=1
         return ans
-
-
-
-
-
-
-
-
-
-
-
-
-

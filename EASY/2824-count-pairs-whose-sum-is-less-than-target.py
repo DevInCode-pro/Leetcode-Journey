@@ -1,3 +1,6 @@
+from typing import List
+
+
 class Solution:
     def countPairs(self, nums: List[int], target: int) -> int:
         nums.sort()
@@ -11,4 +14,3 @@ class Solution:
             else:
                 right-=1
         return count
-        

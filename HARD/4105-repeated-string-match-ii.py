@@ -1,3 +1,6 @@
+import math
+
+
 class Solution:
     def repeatedStringMatch(self, a: str, b: str, x: int, y: int) -> bool:
         lena=len(a)
@@ -13,6 +16,3 @@ class Solution:
         maxn=math.ceil(totalb/lena)+1
         usage=min(x,maxn)
         return (b*y)in (a*usage)[:totalb+slack]
-        
-        
-        

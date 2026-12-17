@@ -1,3 +1,6 @@
+from typing import List
+
+
 class Solution:
     def countMaxOrSubsets(self, nums: list[int]) -> int:
         max_or_value = 0
@@ -24,4 +27,3 @@ class Solution:
 
         # Return the sum of both cases
         return count_without + count_with
-        

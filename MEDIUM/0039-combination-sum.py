@@ -6,10 +6,10 @@ class Solution:
             if total == target:
                 res.append(comb[:])
                 return
-            
+
             if total > target or idx >= len(candidates):
                 return
-            
+
             comb.append(candidates[idx])
             make_combination(idx, comb, total + candidates[idx])
             comb.pop()
@@ -18,4 +18,3 @@ class Solution:
             return res
 
         return make_combination(0, [], 0)
-        

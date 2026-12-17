@@ -22,13 +22,13 @@ public:
             }else if (bobn){
                 answer.push_back("Bob");
                 bob++;
-                
+
             }else{
                 answer.push_back("None");
             }
-            
+
         }
         return answer;
-        
+
     }
 };

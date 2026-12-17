@@ -5,4 +5,3 @@ class Solution:
             if mir_num not in nums:
                 return num
         return -1
-        

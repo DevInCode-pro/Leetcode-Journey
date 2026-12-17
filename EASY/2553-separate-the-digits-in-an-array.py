@@ -6,4 +6,3 @@ class Solution:
             for ch in s:
                 result.append(int(ch))
         return result
-        

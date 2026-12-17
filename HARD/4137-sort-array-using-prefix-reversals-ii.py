@@ -1,3 +1,6 @@
+import heapq
+
+
 class Solution:
     def sortArray(self, nums: list[int], pre: list[int], cost: list[int]) -> int:
         start,target=tuple(nums),tuple(sorted(nums))
@@ -16,19 +19,3 @@ class Solution:
                     dist[nxt]=d+c
                     heapq.heappush(pq,(d+c,nxt))
         return -1
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

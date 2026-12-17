@@ -1,3 +1,6 @@
+from typing import List
+
+
 class Solution:
     def minimumSumSubarray(self, nums: List[int], l: int, r: int) -> int:
         n = len(nums)
@@ -10,4 +13,3 @@ class Solution:
                 if l <= length <= r and s > 0:
                     ans = min(ans, s)
         return -1 if ans == float('inf') else ans
-        

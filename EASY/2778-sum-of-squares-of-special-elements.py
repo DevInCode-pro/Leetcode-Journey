@@ -1,3 +1,6 @@
+from typing import List
+
+
 class Solution:
     def sumOfSquares(self, nums: List[int]) -> int:
         n = len(nums)
@@ -6,4 +9,3 @@ class Solution:
             if n%(i+1)==0:
                 sum+=(nums[i]*nums[i])
         return sum
-        

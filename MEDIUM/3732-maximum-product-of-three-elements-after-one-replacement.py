@@ -1,3 +1,6 @@
+from typing import List
+
+
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
         a = b = 0
@@ -7,4 +10,3 @@ class Solution:
             elif x > b:
                 b = x
         return a * b * 10**5
-        

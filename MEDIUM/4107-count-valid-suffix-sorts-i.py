@@ -16,7 +16,7 @@ class Solution:
             if frequent[nums[i]]==0:
                 diffs+=1
             frequent[nums[i]]+=1
-        
+
             if frequent[nums[i]]==0:
                 diffs-=1
             if frequent[target[i]]==0:
@@ -27,8 +27,3 @@ class Solution:
             if mismatched==0 and diffs==0:
                 countofvalid+=1
         return countofvalid
-            
-            
-        
-        
-        

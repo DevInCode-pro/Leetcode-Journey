@@ -1,9 +1,9 @@
-class Solution(object):
-    def permuteUnique(self, nums):
-        return reduce(lambda a,n:[l[:i]+[n]+l[i:]for l in a for i in xrange((l+[n]).index(n)+1)],nums,[[]])
+from functools import reduce
 
-        """
-        :type nums: List[int]
-        :rtype: List[List[int]]
-        """
-        
+class Solution:
+    def permuteUnique(self, nums):
+        return reduce(
+            lambda a, n: [l[:i] + [n] + l[i:] for l in a for i in range((l + [n]).index(n) + 1)],
+            nums,
+            [[]],
+        )

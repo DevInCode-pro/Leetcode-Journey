@@ -1,3 +1,8 @@
+from functools import cache
+from heapq import heapify, heappop
+from typing import List
+
+
 class Solution:
     def maximumSaleItems(self, items: List[List[int]], budget: int) -> int:
         factors, prices = zip(*items)
@@ -16,7 +21,3 @@ class Solution:
             copies += 2 * pairs
             budget -= pairs * price
         return copies + budget // cheapest
-        
-       
-        
-        
