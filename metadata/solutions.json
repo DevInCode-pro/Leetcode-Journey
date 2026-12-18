@@ -2585,6 +2585,44 @@
       "approach": "Decomposes into irreducible special substrings, recurses inside, and sorts descending."
     },
     {
+      "id": 1028,
+      "title": "Recover a Tree From Preorder Traversal",
+      "slug": "recover-a-tree-from-preorder-traversal",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/1028-recover-a-tree-from-preorder-traversal.cpp",
+      "algorithm": "Preorder DFS with Depth Tracking",
+      "topics": [
+        "String",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(h)",
+      "approach": "Recursively parses dash depth prefixes and node values in preorder to reconstruct left and right subtrees."
+    },
+    {
+      "id": 1096,
+      "title": "Brace Expansion II",
+      "slug": "brace-expansion-ii",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/1096-brace-expansion-ii.cpp",
+      "algorithm": "Recursive Descent Parsing + Set Cartesian Product",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Backtracking",
+        "Stack",
+        "Breadth-First Search",
+        "Sorting"
+      ],
+      "time_complexity": "O(n * 2^n)",
+      "space_complexity": "O(2^n)",
+      "approach": "Evaluates nested braces recursively using set union for commas and Cartesian product for concatenation."
+    },
+    {
       "id": 1526,
       "title": "Minimum Number of Increments on Subarrays to Form a Target Array",
       "slug": "minimum-number-of-increments-on-subarrays-to-form-a-target-array",

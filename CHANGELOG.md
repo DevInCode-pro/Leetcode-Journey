@@ -2,6 +2,12 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.1.0] - 2026-12-18
+
+### Added
+- Added 2 exact accepted Hard C++ solutions (`1028` Recover a Tree From Preorder Traversal, `1096` Brace Expansion II), bringing the total to 168 solutions (79 Easy, 70 Medium, 19 Hard).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.0.0] - 2026-12-17
 
 ### Added
