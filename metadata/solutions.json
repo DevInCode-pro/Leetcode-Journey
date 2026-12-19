@@ -553,6 +553,23 @@
       "approach": "Resizes nums to 2n and copies the first half into the second."
     },
     {
+      "id": 1961,
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/1961-check-if-string-is-a-prefix-of-array.cpp",
+      "algorithm": "Incremental Prefix Concatenation",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "String"
+      ],
+      "time_complexity": "O(S)",
+      "space_complexity": "O(S)",
+      "approach": "Concatenates words in order and checks equality with s, returning false as soon as the accumulated length reaches or exceeds |s|."
+    },
+    {
       "id": 2000,
       "title": "Reverse Prefix of Word",
       "slug": "reverse-prefix-of-word",
@@ -1299,6 +1316,22 @@
       "time_complexity": "O(1)",
       "space_complexity": "O(1)",
       "approach": "Computes ceil(n / 2) directly via (n + 1) / 2."
+    },
+    {
+      "id": 4144,
+      "title": "Sum of Subarray Extremum Ratios I",
+      "slug": "sum-of-subarray-extremum-ratios-i",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4144-sum-of-subarray-extremum-ratios-i.cpp",
+      "algorithm": "Nested Subarray Min/Max Scan",
+      "topics": [
+        "Array",
+        "Enumeration"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "approach": "Enumerates every subarray [i, j] while maintaining running max and min to sum max / min."
     },
     {
       "id": 6,
@@ -2497,6 +2530,38 @@
       "approach": "Precomputes primes up to 1e7 with a static bitset and runs O(n^2) subsequence DP."
     },
     {
+      "id": 4145,
+      "title": "Count Subarrays With Exactly Two Equal Endpoints",
+      "slug": "count-subarrays-with-exactly-two-equal-endpoints",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4145-count-subarrays-with-exactly-two-equal-endpoints.cpp",
+      "algorithm": "Last-Occurrence Ordered Map Scan",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(n)",
+      "approach": "Tracks the last seen index of each value in a std::map and increments the count whenever the current value has appeared before."
+    },
+    {
+      "id": 4146,
+      "title": "Maximum Score With Switching and Decay Penalties I",
+      "slug": "maximum-score-with-switching-and-decay-penalties-i",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4146-maximum-score-with-switching-and-decay-penalties-i.cpp",
+      "algorithm": "3D State-Transition Dynamic Programming",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(n^2)",
+      "approach": "Tracks dp[i][state][streak] across three states, applying linear decay when staying in the same state and transitionCost when switching."
+    },
+    {
       "id": 37,
       "title": "Sudoku Solver",
       "slug": "sudoku-solver",
@@ -2833,6 +2898,24 @@
       "time_complexity": "O(|s| + Q * A log A)",
       "space_complexity": "O(Q)",
       "approach": "Sorts first/last occurrence positions for queried alphabet range and tests midpoint separation."
+    },
+    {
+      "id": 4147,
+      "title": "Sum of Subarray Extremum Ratios II",
+      "slug": "sum-of-subarray-extremum-ratios-ii",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/4147-sum-of-subarray-extremum-ratios-ii.cpp",
+      "algorithm": "Divide and Conquer + Two Pointers + Prefix Sums",
+      "topics": [
+        "Array",
+        "Divide and Conquer",
+        "Prefix Sum",
+        "Two Pointers"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(n)",
+      "approach": "Splits at mid and sums cross-boundary max/min ratios in linear time per level using right prefix max/min, prefix sum arrays, and two monotonic pointers."
     }
   ]
 }

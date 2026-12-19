@@ -2,6 +2,16 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.2.0] - 2026-12-19
+
+### Added
+- Added 5 exact accepted C++ solutions:
+  - Easy: `1961` Check If String Is a Prefix of Array, `4144` Sum of Subarray Extremum Ratios I
+  - Medium: `4145` Count Subarrays With Exactly Two Equal Endpoints, `4146` Maximum Score With Switching and Decay Penalties I
+  - Hard: `4147` Sum of Subarray Extremum Ratios II
+- Brought total original submissions to 173 (81 Easy, 72 Medium, 20 Hard).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.1.0] - 2026-12-18
 
 ### Added
