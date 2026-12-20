@@ -2,6 +2,16 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.3.0] - 2026-12-20
+
+### Added
+- Added 4 exact accepted C++ solutions:
+  - Easy: `4148` Total Character Score
+  - Medium: `4149` Sum of Subarray Extremum Ratios III, `4150` Count Good Arrays
+  - Hard: `4151` Sum of Subarray Extremum Ratios IV
+- Brought total original submissions to 177 (82 Easy, 74 Medium, 21 Hard).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.2.0] - 2026-12-19
 
 ### Added

@@ -1334,6 +1334,22 @@
       "approach": "Enumerates every subarray [i, j] while maintaining running max and min to sum max / min."
     },
     {
+      "id": 4148,
+      "title": "Total Character Score",
+      "slug": "total-character-score",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4148-total-character-score.cpp",
+      "algorithm": "Per-Character Frequency Counting",
+      "topics": [
+        "String",
+        "Counting"
+      ],
+      "time_complexity": "O(|chars| * |word|)",
+      "space_complexity": "O(1)",
+      "approach": "For each character in chars, scans word to count occurrences and adds min(count, limits[i]) to the score."
+    },
+    {
       "id": 6,
       "title": "Zigzag Conversion",
       "slug": "zigzag-conversion",
@@ -2562,6 +2578,38 @@
       "approach": "Tracks dp[i][state][streak] across three states, applying linear decay when staying in the same state and transitionCost when switching."
     },
     {
+      "id": 4149,
+      "title": "Sum of Subarray Extremum Ratios III",
+      "slug": "sum-of-subarray-extremum-ratios-iii",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4149-sum-of-subarray-extremum-ratios-iii.cpp",
+      "algorithm": "Equal-Value Run Length Counting",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Counts maximal consecutive runs of equal values in a single pass, summing triangular run contributions."
+    },
+    {
+      "id": 4150,
+      "title": "Count Good Arrays",
+      "slug": "count-good-arrays",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4150-count-good-arrays.cpp",
+      "algorithm": "1D Rolling Dynamic Programming",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "time_complexity": "O(n * M)",
+      "space_complexity": "O(M)",
+      "approach": "Maintains counts ending at value v mod 10^9 + 7 with transitions from v - 1, v, and v + 1 bounded by nums[i]."
+    },
+    {
       "id": 37,
       "title": "Sudoku Solver",
       "slug": "sudoku-solver",
@@ -2916,6 +2964,23 @@
       "time_complexity": "O(n log n)",
       "space_complexity": "O(n)",
       "approach": "Splits at mid and sums cross-boundary max/min ratios in linear time per level using right prefix max/min, prefix sum arrays, and two monotonic pointers."
+    },
+    {
+      "id": 4151,
+      "title": "Sum of Subarray Extremum Ratios IV",
+      "slug": "sum-of-subarray-extremum-ratios-iv",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/4151-sum-of-subarray-extremum-ratios-iv.cpp",
+      "algorithm": "Monotonic Stack + Sparse Table + Binary Search",
+      "topics": [
+        "Array",
+        "Monotonic Stack",
+        "Binary Search"
+      ],
+      "time_complexity": "O(n log n + n * Q log n)",
+      "space_complexity": "O(n log n)",
+      "approach": "Uses a monotonic stack for each element's minimum span, a sparse table for O(1) range-max queries, and binary search to jump across equal floor(max / min) quotients."
     }
   ]
 }
