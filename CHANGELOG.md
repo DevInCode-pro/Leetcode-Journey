@@ -2,6 +2,16 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.4.0] - 2026-12-21
+
+### Added
+- Added 3 exact accepted Hard C++ solutions:
+  - `0732` My Calendar III
+  - `1255` Maximum Score Words Formed by Letters
+  - `2392` Build a Matrix With Conditions
+- Brought total original submissions to 180 (82 Easy, 74 Medium, 24 Hard).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.3.0] - 2026-12-20
 
 ### Added

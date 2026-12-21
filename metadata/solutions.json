@@ -2681,6 +2681,25 @@
       "optimized_path": "optimized-solutions/HARD/0458-poor-pigs.cpp"
     },
     {
+      "id": 732,
+      "title": "My Calendar III",
+      "slug": "my-calendar-iii",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/0732-my-calendar-iii.cpp",
+      "algorithm": "Sweep-Line Difference Map",
+      "topics": [
+        "Binary Search",
+        "Design",
+        "Segment Tree",
+        "Prefix Sum",
+        "Ordered Set"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(n)",
+      "approach": "Records +1 at start and -1 at end in an ordered map and sweeps cumulative counts on each booking to track maximum overlap."
+    },
+    {
       "id": 761,
       "title": "Special Binary String",
       "slug": "special-binary-string",
@@ -2736,6 +2755,28 @@
       "approach": "Evaluates nested braces recursively using set union for commas and Cartesian product for concatenation."
     },
     {
+      "id": 1255,
+      "title": "Maximum Score Words Formed by Letters",
+      "slug": "maximum-score-words-formed-by-letters",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/1255-maximum-score-words-formed-by-letters.cpp",
+      "algorithm": "Bitmask Subset Enumeration",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Dynamic Programming",
+        "Backtracking",
+        "Bit Manipulation",
+        "Counting",
+        "Bitmask"
+      ],
+      "time_complexity": "O(2^W * (W * L + 26))",
+      "space_complexity": "O(1)",
+      "approach": "Enumerates every subset of words via a bitmask, counts letter usage, validates against available frequencies, and tracks the maximum score."
+    },
+    {
       "id": 1526,
       "title": "Minimum Number of Increments on Subarrays to Form a Target Array",
       "slug": "minimum-number-of-increments-on-subarrays-to-form-a-target-array",
@@ -2769,6 +2810,25 @@
       "time_complexity": "O(Q * (alpha(n) + R))",
       "space_complexity": "O(n + Q)",
       "approach": "Checks each restriction against candidate DSU components before merging."
+    },
+    {
+      "id": 2392,
+      "title": "Build a Matrix With Conditions",
+      "slug": "build-a-matrix-with-conditions",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/2392-build-a-matrix-with-conditions.cpp",
+      "algorithm": "DFS Topological Sort",
+      "topics": [
+        "Array",
+        "Graph Theory",
+        "Topological Sort",
+        "Matrix",
+        "Directed Acyclic Graph"
+      ],
+      "time_complexity": "O(k^2 + R + C)",
+      "space_complexity": "O(k^2 + R + C)",
+      "approach": "Runs DFS topological sort with cycle detection on row and column dependency graphs, then places each value 1..k at its resulting coordinate."
     },
     {
       "id": 3266,
