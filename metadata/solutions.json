@@ -960,6 +960,25 @@
       "approach": "Returns sum(nums) % k directly."
     },
     {
+      "id": 3545,
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/3545-minimum-deletions-for-at-most-k-distinct-characters.cpp",
+      "algorithm": "Frequency Counting + Greedy Sort",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Greedy",
+        "Sorting",
+        "Counting"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "approach": "Counts lowercase letter frequencies, sorts the 26 counts, and sums the smallest 26 - k frequencies to delete."
+    },
+    {
       "id": 3668,
       "title": "Restore Finishing Order",
       "slug": "restore-finishing-order",
@@ -2125,6 +2144,23 @@
       "time_complexity": "O(n)",
       "space_complexity": "O(n)",
       "approach": "Computes non-decreasing runs ending/starting at each index and bridges single gaps."
+    },
+    {
+      "id": 3751,
+      "title": "Total Waviness of Numbers in Range I",
+      "slug": "total-waviness-of-numbers-in-range-i",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/3751-total-waviness-of-numbers-in-range-i.cpp",
+      "algorithm": "Direct Digit Peak/Valley Enumeration",
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Enumeration"
+      ],
+      "time_complexity": "O(R * D)",
+      "space_complexity": "O(D)",
+      "approach": "Converts each integer in [num1, num2] to a string and counts interior digits that form strict local peaks or valleys."
     },
     {
       "id": 3760,

@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.5.0] - 2026-12-22
+
+### Added
+- Added 2 exact accepted C++ solutions:
+  - Easy: `3545` Minimum Deletions for At Most K Distinct Characters
+  - Medium: `3751` Total Waviness of Numbers in Range I
+- Brought total original submissions to 182 (83 Easy, 75 Medium, 24 Hard).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.4.0] - 2026-12-21
 
 ### Added
