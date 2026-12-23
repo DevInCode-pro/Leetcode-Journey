@@ -1689,6 +1689,25 @@
       "approach": "Walks outward in expanding right-hand spiral steps, recording in-bounds cells."
     },
     {
+      "id": 894,
+      "title": "All Possible Full Binary Trees",
+      "slug": "all-possible-full-binary-trees",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0894-all-possible-full-binary-trees.cpp",
+      "algorithm": "Memoized Recursive Partitioning",
+      "topics": [
+        "Dynamic Programming",
+        "Tree",
+        "Recursion",
+        "Memoization",
+        "Binary Tree"
+      ],
+      "time_complexity": "O(2^(n/2))",
+      "space_complexity": "O(n * 2^(n/2))",
+      "approach": "Recursively partitions n - 1 nodes into left and right subtrees, memoizes full binary tree lists per odd size, and combines every left/right pair."
+    },
+    {
       "id": 921,
       "title": "Minimum Add to Make Parentheses Valid",
       "slug": "minimum-add-to-make-parentheses-valid",
@@ -2177,6 +2196,22 @@
       "time_complexity": "O(n)",
       "space_complexity": "O(1)",
       "approach": "Counts unique characters via len(set(s))."
+    },
+    {
+      "id": 3857,
+      "title": "Minimum Cost to Split into Ones",
+      "slug": "minimum-cost-to-split-into-ones",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/3857-minimum-cost-to-split-into-ones.cpp",
+      "algorithm": "Closed-Form Math",
+      "topics": [
+        "Math",
+        "Dynamic Programming"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Computes the invariant total split cost directly via n * (n - 1) / 2."
     },
     {
       "id": 3872,

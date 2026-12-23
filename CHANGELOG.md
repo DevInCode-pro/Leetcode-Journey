@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.6.0] - 2026-12-23
+
+### Added
+- Added 2 exact accepted Medium C++ solutions:
+  - `0894` All Possible Full Binary Trees
+  - `3857` Minimum Cost to Split into Ones
+- Brought total original submissions to 184 (83 Easy, 77 Medium, 24 Hard).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.5.0] - 2026-12-22
 
 ### Added

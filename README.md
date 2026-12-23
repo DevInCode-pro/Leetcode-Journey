@@ -18,12 +18,12 @@ I keep my original accepted code untouched inside `EASY/`, `MEDIUM/`, and `HARD/
 <!-- BEGIN:STATS -->
 | Metric | Count | Share |
 | --- | ---: | ---: |
-| **Total Solved Problems** | **182** | **100.0%** |
-| Easy | 83 | 45.6% |
-| Medium | 75 | 41.2% |
-| Hard | 24 | 13.2% |
-| C++ Solutions | 89 | 48.9% |
-| Python Solutions | 93 | 51.1% |
+| **Total Solved Problems** | **184** | **100.0%** |
+| Easy | 83 | 45.1% |
+| Medium | 77 | 41.8% |
+| Hard | 24 | 13.0% |
+| C++ Solutions | 91 | 49.5% |
+| Python Solutions | 93 | 50.5% |
 | Separate Optimized Alternatives | 13 | — |
 <!-- END:STATS -->
 
@@ -34,9 +34,9 @@ I keep my original accepted code untouched inside `EASY/`, `MEDIUM/`, and `HARD/
 <!-- BEGIN:DIFFICULTY -->
 | Difficulty | Problems | C++ | Python | Share | Distribution |
 | --- | ---: | ---: | ---: | ---: | --- |
-| **EASY** | 83 | 40 | 43 | 45.6% | `█████████░░░░░░░░░░░` |
-| **MEDIUM** | 75 | 32 | 43 | 41.2% | `████████░░░░░░░░░░░░` |
-| **HARD** | 24 | 17 | 7 | 13.2% | `███░░░░░░░░░░░░░░░░░` |
+| **EASY** | 83 | 40 | 43 | 45.1% | `█████████░░░░░░░░░░░` |
+| **MEDIUM** | 77 | 34 | 43 | 41.8% | `████████░░░░░░░░░░░░` |
+| **HARD** | 24 | 17 | 7 | 13.0% | `███░░░░░░░░░░░░░░░░░` |
 <!-- END:DIFFICULTY -->
 
 ---
@@ -46,8 +46,8 @@ I keep my original accepted code untouched inside `EASY/`, `MEDIUM/`, and `HARD/
 <!-- BEGIN:LANGUAGES -->
 | Language | Solutions | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Python** | 93 | 51.1% | `██████████░░░░░░░░░░` |
-| **C++** | 89 | 48.9% | `██████████░░░░░░░░░░` |
+| **Python** | 93 | 50.5% | `██████████░░░░░░░░░░` |
+| **C++** | 91 | 49.5% | `██████████░░░░░░░░░░` |
 <!-- END:LANGUAGES -->
 
 ---
@@ -62,6 +62,7 @@ I keep my original accepted code untouched inside `EASY/`, `MEDIUM/`, and `HARD/
 - **2026-12-20:** Added 4 C++ solutions: 1 Easy (`4148`), 2 Medium (`4149`, `4150`), and 1 Hard (`4151`) — 177 total.
 - **2026-12-21:** Added 3 Hard C++ solutions (`0732`, `1255`, `2392`) — 180 total.
 - **2026-12-22:** Added 2 C++ solutions: 1 Easy (`3545`) and 1 Medium (`3751`) — 182 total.
+- **2026-12-23:** Added 2 Medium C++ solutions (`0894`, `3857`) — 184 total.
 
 ---
 
@@ -98,18 +99,18 @@ Leetcode-Journey/
 ## Topics Covered
 
 <!-- BEGIN:TOPICS -->
-Topics across my 182 solved problems (63 tags from LeetCode):
+Topics across my 184 solved problems (65 tags from LeetCode):
 
 | Topic | Count | Sample Solutions |
 | --- | ---: | --- |
 | Array | 114 | [0001](./EASY/0001-two-sum.cpp), [0014](./EASY/0014-longest-common-prefix.py), [0027](./EASY/0027-remove-element.cpp), [0035](./EASY/0035-search-insert-position.cpp), +110 more |
 | String | 49 | [0013](./EASY/0013-roman-to-integer.py), [0014](./EASY/0014-longest-common-prefix.py), [0344](./EASY/0344-reverse-string.cpp), [0412](./EASY/0412-fizz-buzz.py), +45 more |
-| Math | 46 | [0009](./EASY/0009-palindrome-number.py), [0013](./EASY/0013-roman-to-integer.py), [0292](./EASY/0292-nim-game.py), [0412](./EASY/0412-fizz-buzz.py), +42 more |
+| Math | 47 | [0009](./EASY/0009-palindrome-number.py), [0013](./EASY/0013-roman-to-integer.py), [0292](./EASY/0292-nim-game.py), [0412](./EASY/0412-fizz-buzz.py), +43 more |
 | Sorting | 27 | [0349](./EASY/0349-intersection-of-two-arrays.py), [0414](./EASY/0414-third-maximum-number.cpp), [0888](./EASY/0888-fair-candy-swap.py), [0977](./EASY/0977-squares-of-a-sorted-array.cpp), +23 more |
 | Hash Table | 26 | [0001](./EASY/0001-two-sum.cpp), [0013](./EASY/0013-roman-to-integer.py), [0349](./EASY/0349-intersection-of-two-arrays.py), [0771](./EASY/0771-jewels-and-stones.cpp), +22 more |
 | Simulation | 26 | [0412](./EASY/0412-fizz-buzz.py), [1920](./EASY/1920-build-array-from-permutation.cpp), [1929](./EASY/1929-concatenation-of-array.cpp), [2011](./EASY/2011-final-value-of-variable-after-performing-operations.py), +22 more |
+| Dynamic Programming | 22 | [0118](./EASY/0118-pascals-triangle.py), [0022](./MEDIUM/0022-generate-parentheses.py), [0062](./MEDIUM/0062-unique-paths.cpp), [0894](./MEDIUM/0894-all-possible-full-binary-trees.cpp), +18 more |
 | Two Pointers | 22 | [0027](./EASY/0027-remove-element.cpp), [0283](./EASY/0283-move-zeroes.cpp), [0344](./EASY/0344-reverse-string.cpp), [0349](./EASY/0349-intersection-of-two-arrays.py), +18 more |
-| Dynamic Programming | 20 | [0118](./EASY/0118-pascals-triangle.py), [0022](./MEDIUM/0022-generate-parentheses.py), [0062](./MEDIUM/0062-unique-paths.cpp), [3693](./MEDIUM/3693-climbing-stairs-ii.py), +16 more |
 | Greedy | 18 | [3545](./EASY/3545-minimum-deletions-for-at-most-k-distinct-characters.cpp), [4070](./EASY/4070-minimum-rotations-to-dial-a-number-i.cpp), [4083](./EASY/4083-minimum-deletions-to-make-array-sharp.cpp), [4116](./EASY/4116-assign-umbrella-on-rainy-days.cpp), +14 more |
 | Binary Search | 13 | [0035](./EASY/0035-search-insert-position.cpp), [0349](./EASY/0349-intersection-of-two-arrays.py), [0888](./EASY/0888-fair-candy-swap.py), [1351](./EASY/1351-count-negative-numbers-in-a-sorted-matrix.py), +9 more |
 | Bit Manipulation | 13 | [1486](./EASY/1486-xor-operation-in-an-array.py), [2220](./EASY/2220-minimum-bit-flips-to-convert-number.cpp), [4092](./EASY/4092-binary-digit-score.py), [4111](./EASY/4111-count-consistent-subarrays-i.py), +9 more |
@@ -130,14 +131,15 @@ Topics across my 182 solved problems (63 tags from LeetCode):
 | Game Theory | 3 | [0292](./EASY/0292-nim-game.py), [1561](./MEDIUM/1561-maximum-number-of-coins-you-can-get.cpp), [4113](./MEDIUM/4113-game-of-divisible-sums.py) |
 | Monotonic Stack | 3 | [1526](./HARD/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array.cpp), [4114](./HARD/4114-count-consistent-subarrays-ii.py), [4151](./HARD/4151-sum-of-subarray-extremum-ratios-iv.cpp) |
 | Union-Find | 3 | [1202](./MEDIUM/1202-smallest-string-with-swaps.py), [4136](./MEDIUM/4136-minimum-operations-to-make-array-palindromic.py), [2076](./HARD/2076-process-restricted-friend-requests.cpp) |
+| Binary Tree | 2 | [0894](./MEDIUM/0894-all-possible-full-binary-trees.cpp), [1028](./HARD/1028-recover-a-tree-from-preorder-traversal.cpp) |
 | Brainteaser | 2 | [0292](./EASY/0292-nim-game.py), [2396](./MEDIUM/2396-strictly-palindromic-number.cpp) |
 | Bubble Sort | 2 | [1051](./EASY/1051-height-checker.cpp), [0075](./MEDIUM/0075-sort-colors.cpp) |
 | Divide and Conquer | 2 | [0761](./HARD/0761-special-binary-string.py), [4147](./HARD/4147-sum-of-subarray-extremum-ratios-ii.cpp) |
 | Shortest Path | 2 | [4122](./MEDIUM/4122-earliest-signal-activation-times.cpp), [4137](./HARD/4137-sort-array-using-prefix-reversals-ii.py) |
 | String Matching | 2 | [4105](./HARD/4105-repeated-string-match-ii.py), [4109](./HARD/4109-count-valid-suffix-sorts-ii.py) |
+| Tree | 2 | [0894](./MEDIUM/0894-all-possible-full-binary-trees.cpp), [1028](./HARD/1028-recover-a-tree-from-preorder-traversal.cpp) |
 | Algorithm X | 1 | [0037](./HARD/0037-sudoku-solver.cpp) |
 | Binary Indexed Tree | 1 | [4128](./HARD/4128-weighted-range-sum-queries.py) |
-| Binary Tree | 1 | [1028](./HARD/1028-recover-a-tree-from-preorder-traversal.cpp) |
 | Bitmask | 1 | [1255](./HARD/1255-maximum-score-words-formed-by-letters.cpp) |
 | Counting Sort | 1 | [1051](./EASY/1051-height-checker.cpp) |
 | Dancing Links | 1 | [0037](./HARD/0037-sudoku-solver.cpp) |
@@ -151,6 +153,7 @@ Topics across my 182 solved problems (63 tags from LeetCode):
 | Inclusion-Exclusion Principle | 1 | [1201](./MEDIUM/1201-ugly-number-iii.py) |
 | Least Common Multiple | 1 | [1201](./MEDIUM/1201-ugly-number-iii.py) |
 | Linked List | 1 | [0083](./EASY/0083-remove-duplicates-from-sorted-list.cpp) |
+| Memoization | 1 | [0894](./MEDIUM/0894-all-possible-full-binary-trees.cpp) |
 | Minimax | 1 | [0292](./EASY/0292-nim-game.py) |
 | Nim Game | 1 | [0292](./EASY/0292-nim-game.py) |
 | Ordered Set | 1 | [0732](./HARD/0732-my-calendar-iii.cpp) |
@@ -159,11 +162,11 @@ Topics across my 182 solved problems (63 tags from LeetCode):
 | Prime Number Sieve | 1 | [2523](./MEDIUM/2523-closest-prime-numbers-in-range.py) |
 | Queue | 1 | [0950](./MEDIUM/0950-reveal-cards-in-increasing-order.py) |
 | Quicksort | 1 | [0075](./MEDIUM/0075-sort-colors.cpp) |
+| Recursion | 1 | [0894](./MEDIUM/0894-all-possible-full-binary-trees.cpp) |
 | Rolling Hash | 1 | [4109](./HARD/4109-count-valid-suffix-sorts-ii.py) |
 | Segment Tree | 1 | [0732](./HARD/0732-my-calendar-iii.cpp) |
 | Sieve Theory | 1 | [2523](./MEDIUM/2523-closest-prime-numbers-in-range.py) |
 | Topological Sort | 1 | [2392](./HARD/2392-build-a-matrix-with-conditions.cpp) |
-| Tree | 1 | [1028](./HARD/1028-recover-a-tree-from-preorder-traversal.cpp) |
 | Trie | 1 | [0014](./EASY/0014-longest-common-prefix.py) |
 <!-- END:TOPICS -->
 
@@ -267,10 +270,10 @@ Every row below is generated from [`metadata/solutions.json`](./metadata/solutio
 
 </details>
 
-### MEDIUM (75)
+### MEDIUM (77)
 
 <details>
-<summary>Show all 75 Medium solutions</summary>
+<summary>Show all 77 Medium solutions</summary>
 
 | ID | Problem | Language | Algorithm / Topic | Solution | Time | Space |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -293,6 +296,7 @@ Every row below is generated from [`metadata/solutions.json`](./metadata/solutio
 | 633 | Sum of Square Numbers | C++ | Fermat's Two-Square Theorem | [`0633-sum-of-square-numbers.cpp`](./MEDIUM/0633-sum-of-square-numbers.cpp) | `O(sqrt(c))` | `O(1)` |
 | 784 | Letter Case Permutation | Python | Backtracking | [`0784-letter-case-permutation.py`](./MEDIUM/0784-letter-case-permutation.py) | `O(n * 2^n)` | `O(n * 2^n)` |
 | 885 | Spiral Matrix III | C++ | Spiral Simulation | [`0885-spiral-matrix-iii.cpp`](./MEDIUM/0885-spiral-matrix-iii.cpp) | `O(max(rows, cols)^2)` | `O(rows * cols)` |
+| 894 | All Possible Full Binary Trees | C++ | Memoized Recursive Partitioning | [`0894-all-possible-full-binary-trees.cpp`](./MEDIUM/0894-all-possible-full-binary-trees.cpp) | `O(2^(n/2))` | `O(n * 2^(n/2))` |
 | 921 | Minimum Add to Make Parentheses Valid | C++ | Greedy Balance Counter | [`0921-minimum-add-to-make-parentheses-valid.cpp`](./MEDIUM/0921-minimum-add-to-make-parentheses-valid.cpp) | `O(n)` | `O(1)` |
 | 950 | Reveal Cards In Increasing Order | Python | Reverse Simulation | [`0950-reveal-cards-in-increasing-order.py`](./MEDIUM/0950-reveal-cards-in-increasing-order.py) | `O(n log n)` | `O(n)` |
 | 1190 | Reverse Substrings Between Each Pair of Parentheses | Python | Wormhole Portal Traversal | [`1190-reverse-substrings-between-each-pair-of-parentheses.py`](./MEDIUM/1190-reverse-substrings-between-each-pair-of-parentheses.py) | `O(n)` | `O(n)` |
@@ -321,6 +325,7 @@ Every row below is generated from [`metadata/solutions.json`](./metadata/solutio
 | 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | Python | Prefix & Suffix Run DP | [`3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py`](./MEDIUM/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) | `O(n)` | `O(n)` |
 | 3751 | Total Waviness of Numbers in Range I | C++ | Direct Digit Peak/Valley Enumeration | [`3751-total-waviness-of-numbers-in-range-i.cpp`](./MEDIUM/3751-total-waviness-of-numbers-in-range-i.cpp) | `O(R * D)` | `O(D)` |
 | 3760 | Maximum Substrings With Distinct Start | Python | Distinct Character Count | [`3760-maximum-substrings-with-distinct-start.py`](./MEDIUM/3760-maximum-substrings-with-distinct-start.py) | `O(n)` | `O(1)` |
+| 3857 | Minimum Cost to Split into Ones | C++ | Closed-Form Math | [`3857-minimum-cost-to-split-into-ones.cpp`](./MEDIUM/3857-minimum-cost-to-split-into-ones.cpp) | `O(1)` | `O(1)` |
 | 3872 | Longest Arithmetic Sequence After Changing At Most One Element | Python | Difference-Array Prefix/Suffix DP | [`3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py`](./MEDIUM/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) | `O(n)` | `O(n)` |
 | 3946 | Maximum Number of Items From Sale I | Python | Multiple Counting + 0/1 Knapsack | [`3946-maximum-number-of-items-from-sale-i.py`](./MEDIUM/3946-maximum-number-of-items-from-sale-i.py) | `O(F log F + n * budget)` | `O(F + budget)` |
 | 3947 | Maximum Number of Items From Sale II | Python | Min-Heap Greedy + Divisor Counting | [`3947-maximum-number-of-items-from-sale-ii.py`](./MEDIUM/3947-maximum-number-of-items-from-sale-ii.py) | `O(F log F + n log n)` | `O(F + n)` |
