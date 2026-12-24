@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.7.0] - 2026-12-24
+
+### Added
+- Added 2 exact accepted Medium solutions:
+  - `1277` Count Square Submatrices with All Ones (C++)
+  - `1641` Count Sorted Vowel Strings (Python)
+- Brought total original submissions to 186 (83 Easy, 79 Medium, 24 Hard).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.6.0] - 2026-12-23
 
 ### Added

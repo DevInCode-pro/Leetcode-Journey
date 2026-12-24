@@ -1804,6 +1804,23 @@
       "approach": "Groups swappable indices via DSU and places characters in sorted order per group."
     },
     {
+      "id": 1277,
+      "title": "Count Square Submatrices with All Ones",
+      "slug": "count-square-submatrices-with-all-ones",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/1277-count-square-submatrices-with-all-ones.cpp",
+      "algorithm": "In-Place 2D Dynamic Programming",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "time_complexity": "O(m * n)",
+      "space_complexity": "O(1)",
+      "approach": "Updates each cell in place with the side length of the largest all-ones square ending there using top, left, and top-left neighbors, accumulating the sum as the total count."
+    },
+    {
       "id": 1492,
       "title": "The kth Factor of n",
       "slug": "the-kth-factor-of-n",
@@ -1839,6 +1856,23 @@
       "space_complexity": "O(n)",
       "approach": "Sorts piles and greedily picks second-largest values from the back via a deque.",
       "optimized_path": "optimized-solutions/MEDIUM/1561-maximum-number-of-coins-you-can-get.cpp"
+    },
+    {
+      "id": 1641,
+      "title": "Count Sorted Vowel Strings",
+      "slug": "count-sorted-vowel-strings",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/1641-count-sorted-vowel-strings.py",
+      "algorithm": "Combinatorics (Stars and Bars)",
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Combinatorics"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Applies stars and bars to count non-decreasing sequences of length n over 5 vowels directly via C(n + 4, 4)."
     },
     {
       "id": 1689,
