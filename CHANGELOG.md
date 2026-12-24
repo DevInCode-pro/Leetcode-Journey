@@ -2,6 +2,12 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.7.1] - 2026-12-24
+
+### Added
+- Added `docs/achievements.md` and `docs/assets/leetcode-guardian-badge.png` documenting LeetCode badge achievements, including the **Guardian** badge (Top 1.0%, rating 2186).
+- Linked `docs/achievements.md` from `README.md`.
+
 ## [2.7.0] - 2026-12-24
 
 ### Added

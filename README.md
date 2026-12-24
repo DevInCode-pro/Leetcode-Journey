@@ -8,6 +8,7 @@ This is my personal LeetCode log — every problem I've solved so far in **C++**
 
 - **GitHub:** [DevInCode-pro/Leetcode-Journey](https://github.com/DevInCode-pro/Leetcode-Journey)
 - **LeetCode:** [THARUN_DEV_666](https://leetcode.com/u/THARUN_DEV_666/)
+- **Achievements:** [LeetCode Guardian Badge & Milestones](./docs/achievements.md)
 
 I keep my original accepted code untouched inside `EASY/`, `MEDIUM/`, and `HARD/` so this repo reflects how I actually solved each problem at the time. Whenever I revisit an older solution and come up with a faster or cleaner approach, I add that separate version under [`optimized-solutions/`](./optimized-solutions) and compare the two in [docs/optimizations.md](./docs/optimizations.md).
 
@@ -78,6 +79,8 @@ Leetcode-Journey/
 ├── metadata/
 │   └── solutions.json            # Problem IDs, topics, algorithms, and complexities
 ├── docs/
+│   ├── achievements.md           # LeetCode badges & contest milestones (Guardian badge)
+│   ├── assets/                   # Badge images and static assets
 │   ├── optimizations.md          # Notes comparing original vs. optimized approaches
 │   └── modifications.md          # Preservation record & code-review notes
 ├── scripts/
