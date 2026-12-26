@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.8.0] - 2026-12-26
+
+### Added
+- Added 6 exact accepted solutions (solved 2026-12-24 through 2026-12-26):
+  - Easy: `2469` Convert the Temperature (C++), `3842` Toggle Light Bulbs (Python)
+  - Medium: `0319` Bulb Switcher (C++), `1038` Binary Search Tree to Greater Sum Tree (Python), `1282` Group the People Given the Group Size They Belong To (C++), `2265` Count Nodes Equal to Average of Subtree (C++)
+- Brought total original submissions to 192 (85 Easy, 83 Medium, 24 Hard; 96 C++, 96 Python).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.7.1] - 2026-12-24
 
 ### Added

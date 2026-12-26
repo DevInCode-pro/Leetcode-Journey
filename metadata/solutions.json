@@ -717,6 +717,21 @@
       "optimized_path": "optimized-solutions/EASY/2418-sort-the-people.cpp"
     },
     {
+      "id": 2469,
+      "title": "Convert the Temperature",
+      "slug": "convert-the-temperature",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/2469-convert-the-temperature.cpp",
+      "algorithm": "Direct Formula Conversion",
+      "topics": [
+        "Math"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Computes Kelvin (celsius + 273.15) and Fahrenheit (celsius * 1.80 + 32.00) directly and returns them in a vector."
+    },
+    {
       "id": 2553,
       "title": "Separate the Digits in an Array",
       "slug": "separate-the-digits-in-an-array",
@@ -1057,6 +1072,24 @@
       "time_complexity": "O(k)",
       "space_complexity": "O(1)",
       "approach": "Swaps symmetric characters in s[0..k-1]."
+    },
+    {
+      "id": 3842,
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3842-toggle-light-bulbs.py",
+      "algorithm": "Boolean Parity Array",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Simulation"
+      ],
+      "time_complexity": "O(n + M)",
+      "space_complexity": "O(M)",
+      "approach": "Tracks toggle parity for bulb indices 1..100 in a fixed-size boolean array and collects indices left on in ascending order."
     },
     {
       "id": 3884,
@@ -1603,6 +1636,22 @@
       "optimized_path": "optimized-solutions/MEDIUM/0260-single-number-iii.cpp"
     },
     {
+      "id": 319,
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0319-bulb-switcher.cpp",
+      "algorithm": "Perfect Squares Count (Math)",
+      "topics": [
+        "Math",
+        "Brainteaser"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Only bulbs with an odd number of divisors (perfect squares) remain on after n rounds, so returns floor(sqrt(n))."
+    },
+    {
       "id": 438,
       "title": "Find All Anagrams in a String",
       "slug": "find-all-anagrams-in-a-string",
@@ -1744,6 +1793,24 @@
       "approach": "Reconstructs deck order from largest to smallest by rotating the last card to front."
     },
     {
+      "id": 1038,
+      "title": "Binary Search Tree to Greater Sum Tree",
+      "slug": "binary-search-tree-to-greater-sum-tree",
+      "difficulty": "MEDIUM",
+      "language": "Python",
+      "path": "MEDIUM/1038-binary-search-tree-to-greater-sum-tree.py",
+      "algorithm": "Reverse In-Order DFS",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(h)",
+      "approach": "Traverses the BST in right-root-left order while maintaining a running suffix sum and updates each node value in place."
+    },
+    {
       "id": 1190,
       "title": "Reverse Substrings Between Each Pair of Parentheses",
       "slug": "reverse-substrings-between-each-pair-of-parentheses",
@@ -1819,6 +1886,23 @@
       "time_complexity": "O(m * n)",
       "space_complexity": "O(1)",
       "approach": "Updates each cell in place with the side length of the largest all-ones square ending there using top, left, and top-left neighbors, accumulating the sum as the total count."
+    },
+    {
+      "id": 1282,
+      "title": "Group the People Given the Group Size They Belong To",
+      "slug": "group-the-people-given-the-group-size-they-belong-to",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/1282-group-the-people-given-the-group-size-they-belong-to.cpp",
+      "algorithm": "Greedy Bucket Flushing",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Greedy"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Buckets person indices by required group size and immediately flushes each bucket to the answer once it reaches its target size."
     },
     {
       "id": 1492,
@@ -2011,6 +2095,23 @@
       "time_complexity": "O(n)",
       "space_complexity": "O(1)",
       "approach": "Tracks running left and right sums to find the index with minimum average difference."
+    },
+    {
+      "id": 2265,
+      "title": "Count Nodes Equal to Average of Subtree",
+      "slug": "count-nodes-equal-to-average-of-subtree",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/2265-count-nodes-equal-to-average-of-subtree.cpp",
+      "algorithm": "Post-Order DFS (Sum & Count)",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(h)",
+      "approach": "Recursively computes each subtree's (sum, node count) pair in post-order and increments the counter whenever root->val equals nodeSum / nodeCount."
     },
     {
       "id": 2295,
