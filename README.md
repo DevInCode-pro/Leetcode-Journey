@@ -3,6 +3,7 @@
 [![Quality Checks](https://github.com/DevInCode-pro/Leetcode-Journey/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/DevInCode-pro/Leetcode-Journey/actions/workflows/quality-checks.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-THARUN__DEV__666-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/THARUN_DEV_666/)
+**contact:d.tharundev@gmail.com**
 
 This is my personal LeetCode log — every problem I've solved so far in **C++** and **Python**, saved as the exact code I submitted and got Accepted with on LeetCode.
 
