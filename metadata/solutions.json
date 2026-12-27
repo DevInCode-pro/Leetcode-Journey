@@ -1108,6 +1108,23 @@
       "approach": "Finds the smallest i <= n // 2 where s[i] == s[n - i - 1]."
     },
     {
+      "id": 3894,
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/3894-traffic-signal-color.py",
+      "algorithm": "Direct Conditional Classification",
+      "topics": [
+        "Math",
+        "String",
+        "Simulation"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Maps timer values directly to Green (0), Orange (30), Red ((30, 90]), or Invalid."
+    },
+    {
       "id": 3898,
       "title": "Find the Degree of Each Vertex",
       "slug": "find-the-degree-of-each-vertex",
@@ -1400,6 +1417,22 @@
       "time_complexity": "O(|chars| * |word|)",
       "space_complexity": "O(1)",
       "approach": "For each character in chars, scans word to count occurrences and adds min(count, limits[i]) to the score."
+    },
+    {
+      "id": 4153,
+      "title": "Maximum Reachable Level",
+      "slug": "maximum-reachable-level",
+      "difficulty": "EASY",
+      "language": "C++",
+      "path": "EASY/4153-maximum-reachable-level.cpp",
+      "algorithm": "Level-by-Level Simulation",
+      "topics": [
+        "Math",
+        "Simulation"
+      ],
+      "time_complexity": "O(100 - x)",
+      "space_complexity": "O(1)",
+      "approach": "Simulates leveling up one step at a time while deducting fastRate below level 70 and slowRate from 70 to 99 until time runs out or level 100 is reached."
     },
     {
       "id": 6,
@@ -2816,6 +2849,40 @@
       "approach": "Maintains counts ending at value v mod 10^9 + 7 with transitions from v - 1, v, and v + 1 bounded by nums[i]."
     },
     {
+      "id": 4154,
+      "title": "Permutation Difference Between Two Strings II",
+      "slug": "permutation-difference-between-two-strings-ii",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4154-permutation-difference-between-two-strings-ii.cpp",
+      "algorithm": "Per-Character Position Queue Matching",
+      "topics": [
+        "String",
+        "Hash Table",
+        "Greedy"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Stores sorted occurrence indices for each letter in s and greedily matches duplicate characters in order against t to minimize total index difference."
+    },
+    {
+      "id": 4155,
+      "title": "Number of Subarrays With Bitwise AND Equal to GCD I",
+      "slug": "number-of-subarrays-with-bitwise-and-equal-to-gcd-i",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/4155-number-of-subarrays-with-bitwise-and-equal-to-gcd-i.cpp",
+      "algorithm": "Compressed (AND, GCD) Suffix Ranges",
+      "topics": [
+        "Array",
+        "Bit Manipulation",
+        "Number Theory"
+      ],
+      "time_complexity": "O(n log M)",
+      "space_complexity": "O(log M)",
+      "approach": "Maintains compressed intervals of distinct (bitwise AND, GCD) pairs ending at each right endpoint and counts all ranges where AND equals GCD."
+    },
+    {
       "id": 37,
       "title": "Sudoku Solver",
       "slug": "sudoku-solver",
@@ -3016,6 +3083,23 @@
       "time_complexity": "O(Q * (alpha(n) + R))",
       "space_complexity": "O(n + Q)",
       "approach": "Checks each restriction against candidate DSU components before merging."
+    },
+    {
+      "id": 2088,
+      "title": "Count Fertile Pyramids in a Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/2088-count-fertile-pyramids-in-a-land.cpp",
+      "algorithm": "Two-Pass 2D Dynamic Programming",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "time_complexity": "O(m * n)",
+      "space_complexity": "O(m * n)",
+      "approach": "Computes the maximum pyramid height (minus 1) at each apex in bottom-up and top-down passes using the three cells below/above, summing counts for upright and inverse pyramids."
     },
     {
       "id": 2392,
@@ -3247,6 +3331,24 @@
       "time_complexity": "O(n log n + n * Q log n)",
       "space_complexity": "O(n log n)",
       "approach": "Uses a monotonic stack for each element's minimum span, a sparse table for O(1) range-max queries, and binary search to jump across equal floor(max / min) quotients."
+    },
+    {
+      "id": 4156,
+      "title": "Number of Subarrays With Bitwise AND Equal to GCD II",
+      "slug": "number-of-subarrays-with-bitwise-and-equal-to-gcd-ii",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/4156-number-of-subarrays-with-bitwise-and-equal-to-gcd-ii.cpp",
+      "algorithm": "Offline Queries + Lazy Segment Tree + Compressed (AND, GCD) Ranges",
+      "topics": [
+        "Array",
+        "Bit Manipulation",
+        "Number Theory",
+        "Segment Tree"
+      ],
+      "time_complexity": "O((n log M + q) log n)",
+      "space_complexity": "O(n + q)",
+      "approach": "Sweeps right endpoints offline while maintaining compressed (AND, GCD) suffix intervals, range-adds valid left-endpoint ranges in a lazy segment tree, and answers each query on [l, r]."
     }
   ]
 }

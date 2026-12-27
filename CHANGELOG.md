@@ -2,6 +2,16 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.9.0] - 2026-12-27
+
+### Added
+- Added 6 exact accepted solutions:
+  - Easy: `3894` Traffic Signal Color (Python), `4153` Maximum Reachable Level (C++)
+  - Medium: `4154` Permutation Difference Between Two Strings II (C++), `4155` Number of Subarrays With Bitwise AND Equal to GCD I (C++)
+  - Hard: `2088` Count Fertile Pyramids in a Land (C++), `4156` Number of Subarrays With Bitwise AND Equal to GCD II (C++)
+- Brought total original submissions to 198 (87 Easy, 85 Medium, 26 Hard; 101 C++, 97 Python).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.8.0] - 2026-12-26
 
 ### Added
