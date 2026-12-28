@@ -1754,6 +1754,26 @@
       "approach": "Branches between original and toggled case at each alphabetic character."
     },
     {
+      "id": 877,
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0877-stone-game.cpp",
+      "algorithm": "Parity Invariant (Game Theory)",
+      "topics": [
+        "Array",
+        "Math",
+        "Dynamic Programming",
+        "Minimax",
+        "Game Theory",
+        "Zero-Sum Game"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "With an even number of piles and an odd total sum, the first player can always force picking all even-indexed or all odd-indexed piles and guarantee a win."
+    },
+    {
       "id": 885,
       "title": "Spiral Matrix III",
       "slug": "spiral-matrix-iii",
@@ -1842,6 +1862,22 @@
       "time_complexity": "O(n)",
       "space_complexity": "O(h)",
       "approach": "Traverses the BST in right-root-left order while maintaining a running suffix sum and updates each node value in place."
+    },
+    {
+      "id": 1043,
+      "title": "Partition Array for Maximum Sum",
+      "slug": "partition-array-for-maximum-sum",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/1043-partition-array-for-maximum-sum.cpp",
+      "algorithm": "Bottom-Up 1D Dynamic Programming",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "time_complexity": "O(n * k)",
+      "space_complexity": "O(n)",
+      "approach": "Iterates backward from n - 1 to 0, trying partitions of length 1..k while tracking the running segment maximum and maximizing dp[i + 1] + currMax * length."
     },
     {
       "id": 1190,

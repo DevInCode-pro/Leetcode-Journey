@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.10.0] - 2026-12-28
+
+### Added
+- Added 2 exact accepted Medium C++ solutions:
+  - `0877` Stone Game
+  - `1043` Partition Array for Maximum Sum
+- Reached **200** total original submissions (87 Easy, 87 Medium, 26 Hard; 103 C++, 97 Python).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.9.0] - 2026-12-27
 
 ### Added
