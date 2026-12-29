@@ -2,6 +2,16 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.11.0] - 2026-12-29
+
+### Added
+- Added 3 exact accepted Hard solutions:
+  - `1411` Number of Ways to Paint N × 3 Grid (C++)
+  - `1611` Minimum One Bit Operations to Make Integers Zero (Python)
+  - `3530` Maximum Profit from Valid Topological Order in DAG (C++)
+- Brought total original submissions to 203 (87 Easy, 87 Medium, 29 Hard; 105 C++, 98 Python).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.10.0] - 2026-12-28
 
 ### Added
