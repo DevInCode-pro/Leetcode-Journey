@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.12.0] - 2026-12-30
+
+### Added
+- Added 3 exact accepted solutions:
+  - Easy: `2053` Kth Distinct String in an Array (Python)
+  - Medium: `0005` Longest Palindromic Substring (C++), `0053` Maximum Subarray (C++)
+- Brought total original submissions to 206 (88 Easy, 89 Medium, 29 Hard; 107 C++, 99 Python).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.11.0] - 2026-12-29
 
 ### Added

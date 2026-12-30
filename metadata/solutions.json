@@ -604,6 +604,24 @@
       "approach": "Checks each operation's middle character to add +1 or -1."
     },
     {
+      "id": 2053,
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/2053-kth-distinct-string-in-an-array.py",
+      "algorithm": "Frequency Counting with Order Preservation",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Counts occurrences with Counter, filters strings appearing once in original order, and returns the k-th element or an empty string."
+    },
+    {
       "id": 2089,
       "title": "Find Target Indices After Sorting Array",
       "slug": "find-target-indices-after-sorting-array",
@@ -1435,6 +1453,24 @@
       "approach": "Simulates leveling up one step at a time while deducting fastRate below level 70 and slowRate from 70 to 99 until time runs out or level 100 is reached."
     },
     {
+      "id": 5,
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0005-longest-palindromic-substring.cpp",
+      "algorithm": "Expand Around Center",
+      "topics": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming",
+        "Manacher"
+      ],
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(n)",
+      "approach": "Expands outward from each odd (i, i) and even (i, i + 1) center to track the longest palindromic substring boundaries."
+    },
+    {
       "id": 6,
       "title": "Zigzag Conversion",
       "slug": "zigzag-conversion",
@@ -1598,6 +1634,23 @@
       "time_complexity": "O(n * n!)",
       "space_complexity": "O(n * n!)",
       "approach": "Inserts each element into existing permutations up to its first duplicate position."
+    },
+    {
+      "id": 53,
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/0053-maximum-subarray.cpp",
+      "algorithm": "2-Row Tabulated DP (Kadane's Algorithm)",
+      "topics": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ],
+      "time_complexity": "O(n)",
+      "space_complexity": "O(n)",
+      "approach": "Tracks dp[1][i] (best subarray ending at i) and dp[0][i] (best subarray up to i) across the array to return the global maximum."
     },
     {
       "id": 62,
