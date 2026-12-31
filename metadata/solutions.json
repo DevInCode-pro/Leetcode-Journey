@@ -490,6 +490,21 @@
       "approach": "Finds the maximum row sum across all customer accounts."
     },
     {
+      "id": 1791,
+      "title": "Find Center of Star Graph",
+      "slug": "find-center-of-star-graph",
+      "difficulty": "EASY",
+      "language": "Python",
+      "path": "EASY/1791-find-center-of-star-graph.py",
+      "algorithm": "Shared Vertex Check Across Two Edges",
+      "topics": [
+        "Graph Theory"
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "approach": "Returns the single vertex common to the first two edges, which must be the center of a star graph."
+    },
+    {
       "id": 1816,
       "title": "Truncate Sentence",
       "slug": "truncate-sentence",
@@ -1933,6 +1948,27 @@
       "approach": "Iterates backward from n - 1 to 0, trying partitions of length 1..k while tracking the running segment maximum and maximizing dp[i + 1] + currMax * length."
     },
     {
+      "id": 1140,
+      "title": "Stone Game II",
+      "slug": "stone-game-ii",
+      "difficulty": "MEDIUM",
+      "language": "C++",
+      "path": "MEDIUM/1140-stone-game-ii.cpp",
+      "algorithm": "Suffix Sums + Bottom-Up Minimax DP",
+      "topics": [
+        "Array",
+        "Math",
+        "Dynamic Programming",
+        "Minimax",
+        "Prefix Sum",
+        "Game Theory",
+        "Zero-Sum Game"
+      ],
+      "time_complexity": "O(n^3)",
+      "space_complexity": "O(n^2)",
+      "approach": "Computes dp[i][m] as the maximum stones the current player can get from index i with parameter m by maximizing suffixSum[i] - dp[i + x][max(m, x)] over 1 <= x <= 2m."
+    },
+    {
       "id": 1190,
       "title": "Reverse Substrings Between Each Pair of Parentheses",
       "slug": "reverse-substrings-between-each-pair-of-parentheses",
@@ -3139,6 +3175,24 @@
       "approach": "Enumerates every subset of words via a bitmask, counts letter usage, validates against available frequencies, and tracks the maximum score."
     },
     {
+      "id": 1402,
+      "title": "Reducing Dishes",
+      "slug": "reducing-dishes",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/1402-reducing-dishes.cpp",
+      "algorithm": "Sorting + Greedy Reverse Prefix Sum",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy",
+        "Sorting"
+      ],
+      "time_complexity": "O(n log n)",
+      "space_complexity": "O(1)",
+      "approach": "Sorts satisfaction values ascending and greedily prepends dishes from highest to lowest while the running suffix sum stays positive, adding total to the answer each step."
+    },
+    {
       "id": 1411,
       "title": "Number of Ways to Paint N \u00d7 3 Grid",
       "slug": "number-of-ways-to-paint-n-3-grid",
@@ -3191,6 +3245,22 @@
       "time_complexity": "O(log n)",
       "space_complexity": "O(log n)",
       "approach": "Finds the highest set bit 2^k and reduces n to n ^ 2^k using the Gray code reflection identity 2^(k + 1) - 1 - f(n ^ 2^k)."
+    },
+    {
+      "id": 1931,
+      "title": "Painting a Grid With Three Different Colors",
+      "slug": "painting-a-grid-with-three-different-colors",
+      "difficulty": "HARD",
+      "language": "C++",
+      "path": "HARD/1931-painting-a-grid-with-three-different-colors.cpp",
+      "algorithm": "Base-3 Column Pattern Bitmask DP",
+      "topics": [
+        "Dynamic Programming",
+        "Graph Coloring"
+      ],
+      "time_complexity": "O(n * 3^(2m))",
+      "space_complexity": "O(n * 3^m + 3^(2m))",
+      "approach": "Enumerates all valid base-3 colorings for a single column, precomputes pairwise horizontal compatibility, and runs column-by-column DP modulo 1e9 + 7."
     },
     {
       "id": 2076,

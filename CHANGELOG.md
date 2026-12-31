@@ -2,6 +2,16 @@
 
 All notable changes to this repository are documented in this file.
 
+## [2.13.0] - 2026-12-31
+
+### Added
+- Added 4 exact accepted solutions:
+  - Easy: `1791` Find Center of Star Graph (Python)
+  - Medium: `1140` Stone Game II (C++)
+  - Hard: `1402` Reducing Dishes (C++), `1931` Painting a Grid With Three Different Colors (C++)
+- Brought total original submissions to 210 (89 Easy, 90 Medium, 31 Hard; 110 C++, 100 Python).
+- Updated `metadata/solutions.json` and regenerated `README.md`.
+
 ## [2.12.0] - 2026-12-30
 
 ### Added
